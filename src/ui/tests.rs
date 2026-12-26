@@ -126,7 +126,7 @@ fn previews() {
                 continue;
             };
             let tex = &textures[&mesh.texture_id];
-            for face in mesh.indices.chunks_exact(3) {
+            for face in mesh.indices.as_chunks::<3>().0 {
                 let [a, b, c] = [0, 1, 2].map(|i| mesh.vertices[face[i] as usize]);
                 let e = b.pos - a.pos;
                 let f = c.pos - a.pos;

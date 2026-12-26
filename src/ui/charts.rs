@@ -164,7 +164,7 @@ pub(super) fn grid(panel: &mut Panel, ui: &mut Ui) {
         p.line_segment(
             [
                 pos2(mid, y),
-                pos2(mid + (v / 4.).clamp(-1., 1.) * (end - mid), y),
+                pos2(mid + (v / 8.).clamp(-1., 1.) * (end - mid), y),
             ],
             Stroke::new(3_f32, c),
         );

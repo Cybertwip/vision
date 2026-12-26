@@ -186,7 +186,7 @@ impl Panel {
             ),
             (
                 "HOST RETURN",
-                format!("{delivered:.2} GV/s"),
+                format!("{delivered:.2} Gvec/s"),
                 if delivered > 10. { MINT } else { PEACH },
             ),
             ("MAC RATE", format!("{:.3} TMAC/s", delivered * 0.064), BLUE),

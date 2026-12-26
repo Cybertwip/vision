@@ -125,3 +125,46 @@ assert reached==set(adj) and len(pads)==448
 print("224 independent optical routes checked end to end")
 for file in re.findall(r'\(model "\$\{KIPRJMOD\}/([^"]+)"',board):
     assert (HW/file).is_file(),file
+
+# KiCad supplies the actual references, values and footprint identifiers.
+# Keep a per-placement export plus a BOM grouped by interchangeable models.
+kicad("export","bom","--fields","Reference,Value,Footprint","--labels","Reference,Value,Footprint","--sort-asc","-o",HW/"parts.csv")
+notes={
+    "Host":"64-bit source and sink with static SPI configuration",
+    "InputFIFO":"64 x 64-bit ingress buffer",
+    "OutputFIFO":"64 x 64-bit egress buffer with reservations",
+    "Sequencer":"Credit accounting and sample strobes",
+    "Timebase":"32 GHz logical vector clock and deskew",
+    "Supply":"External 5 V input interface",
+    "Regulators":"Logic and analog rails plus detector bias and reference",
+    "Bias":"8 laser setpoints + 8 modulator biases + 64 static weight controls",
+    "DAC":"8-bit inverse-transfer LUT and DAC / 45 GHz pole",
+    "RF":"Matched driver / gain 3 / 55 GHz pole",
+    "CW":"CW optical carrier / 5 mW nominal",
+    "MZM":"TFLN Mach-Zehnder / 3 V half-wave / 70 GHz pole",
+    "Split":"Passive equal-power 1 to 8 optical fan-out",
+    "Weight":"Two-output signed Mach-Zehnder weight cell",
+    "Mux":"Eight-wavelength optical combiner",
+    "Detector":"InGaAs PIN / 0.8 A per W / 50 GHz pole",
+    "TIA":"Balanced transimpedance / 400 ohm / 40 GHz pole",
+    "ADC":"Bipolar 8-bit ADC / 45 GHz input pole",
+}
+groups_by_model=defaultdict(list)
+seen_refs=set()
+with (HW/"parts.csv").open(encoding="utf-8-sig",newline="") as f:
+    for ref,value,fp in list(csv.reader(f))[1:]:
+        assert ref not in seen_refs
+        seen_refs.add(ref)
+        model,expected=parts[ref]
+        assert expected==value and fp=="Vision:"+model
+        assert (HW/"Vision.pretty"/(model+".kicad_mod")).is_file()
+        description={"Weight":"MZI weight","Mux":"WDM combiner"}.get(model,value)
+        groups_by_model[model,description,fp].append(ref)
+assert seen_refs==parts.keys()
+with (HW/"BOM.csv").open("w",newline="") as f:
+    w=csv.writer(f,lineterminator="\n")
+    w.writerow(["Item","Qty","References","Description","Footprint","Ports each","Model assumptions","Sourcing"])
+    for idx,((model,desc,fp),refs) in enumerate(sorted(groups_by_model.items()),1):
+        refs.sort(key=lambda r:int(re.search(r'\d+',r)[0]))
+        w.writerow([idx,len(refs)," ".join(refs),desc,fp,len(symbols[model]),notes[model],"Concept module - MPN unselected"])
+print(f"BOM covers all {len(seen_refs)} references in {len(groups_by_model)} lines")

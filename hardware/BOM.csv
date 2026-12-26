@@ -1,0 +1,26 @@
+Item,Qty,References,Description,Footprint,Ports each,Model assumptions,Sourcing
+1,8,AD1 AD2 AD3 AD4 AD5 AD6 AD7 AD8,8-bit ADC,Vision:ADC,16,Bipolar 8-bit ADC / 45 GHz input pole,Concept module - MPN unselected
+2,1,U6,SPI trims / laser drivers,Vision:Bias,87,8 laser setpoints + 8 modulator biases + 64 static weight controls,Concept module - MPN unselected
+3,1,LD1,CW 1548 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+4,1,LD2,CW 1550 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+5,1,LD3,CW 1552 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+6,1,LD4,CW 1554 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+7,1,LD5,CW 1556 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+8,1,LD6,CW 1558 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+9,1,LD7,CW 1560 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+10,1,LD8,CW 1562 nm,Vision:CW,3,CW optical carrier / 5 mW nominal,Concept module - MPN unselected
+11,8,DA1 DA2 DA3 DA4 DA5 DA6 DA7 DA8,LUT + 8-bit DAC,Vision:DAC,16,8-bit inverse-transfer LUT and DAC / 45 GHz pole,Concept module - MPN unselected
+12,16,PD1 PD2 PD3 PD4 PD5 PD6 PD7 PD8 PD9 PD10 PD11 PD12 PD13 PD14 PD15 PD16,InGaAs PIN,Vision:Detector,3,InGaAs PIN / 0.8 A per W / 50 GHz pole,Concept module - MPN unselected
+13,1,U1,Host DMA / computer,Vision:Host,139,64-bit source and sink with static SPI configuration,Concept module - MPN unselected
+14,1,U2,Ingress SRAM 64 x 64,Vision:InputFIFO,136,64 x 64-bit ingress buffer,Concept module - MPN unselected
+15,8,M1 M2 M3 M4 M5 M6 M7 M8,TFLN MZM,Vision:MZM,5,TFLN Mach-Zehnder / 3 V half-wave / 70 GHz pole,Concept module - MPN unselected
+16,16,MX1 MX2 MX3 MX4 MX5 MX6 MX7 MX8 MX9 MX10 MX11 MX12 MX13 MX14 MX15 MX16,WDM combiner,Vision:Mux,9,Eight-wavelength optical combiner,Concept module - MPN unselected
+17,1,U3,Egress SRAM 64 x 64,Vision:OutputFIFO,137,64 x 64-bit egress buffer with reservations,Concept module - MPN unselected
+18,8,A1 A2 A3 A4 A5 A6 A7 A8,RF driver,Vision:RF,4,Matched driver / gain 3 / 55 GHz pole,Concept module - MPN unselected
+19,1,U5,PMIC + references,Vision:Regulators,6,Logic and analog rails plus detector bias and reference,Concept module - MPN unselected
+20,1,U4,Credit / valid delay,Vision:Sequencer,9,Credit accounting and sample strobes,Concept module - MPN unselected
+21,8,S1 S2 S3 S4 S5 S6 S7 S8,1 to 8 splitter,Vision:Split,9,Passive equal-power 1 to 8 optical fan-out,Concept module - MPN unselected
+22,1,J1,External supply,Vision:Supply,2,External 5 V input interface,Concept module - MPN unselected
+23,8,T1 T2 T3 T4 T5 T6 T7 T8,Balanced TIA,Vision:TIA,5,Balanced transimpedance / 400 ohm / 40 GHz pole,Concept module - MPN unselected
+24,1,X1,PLL + deskew,Vision:Timebase,7,32 GHz logical vector clock and deskew,Concept module - MPN unselected
+25,64,W1 W2 W3 W4 W5 W6 W7 W8 W9 W10 W11 W12 W13 W14 W15 W16 W17 W18 W19 W20 W21 W22 W23 W24 W25 W26 W27 W28 W29 W30 W31 W32 W33 W34 W35 W36 W37 W38 W39 W40 W41 W42 W43 W44 W45 W46 W47 W48 W49 W50 W51 W52 W53 W54 W55 W56 W57 W58 W59 W60 W61 W62 W63 W64,MZI weight,Vision:Weight,5,Two-output signed Mach-Zehnder weight cell,Concept module - MPN unselected

@@ -38,7 +38,7 @@ Options
 
 fn hex(s: &str) -> Result<u64> {
     let s = s.trim().trim_start_matches("0x").replace('_', "");
-    Ok(u64::from_str_radix(&s, 16).context("Expected a hexadecimal 64-bit word")?)
+    u64::from_str_radix(&s, 16).context("Expected a hexadecimal 64-bit word")
 }
 fn cli(args: Vec<String>) -> Result<()> {
     let mut cfg = Settings::default();
