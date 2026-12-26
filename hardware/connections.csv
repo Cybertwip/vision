@@ -1,0 +1,1500 @@
+reference,model,value,pin,function,type,net
+A1,RF,RF driver,1,VIN,input,DAC0
+A1,RF,RF driver,2,VANA,power_in,VANA
+A1,RF,RF driver,3,GND,power_in,GND
+A1,RF,RF driver,4,RF,output,RF0
+A2,RF,RF driver,1,VIN,input,DAC1
+A2,RF,RF driver,2,VANA,power_in,VANA
+A2,RF,RF driver,3,GND,power_in,GND
+A2,RF,RF driver,4,RF,output,RF1
+A3,RF,RF driver,1,VIN,input,DAC2
+A3,RF,RF driver,2,VANA,power_in,VANA
+A3,RF,RF driver,3,GND,power_in,GND
+A3,RF,RF driver,4,RF,output,RF2
+A4,RF,RF driver,1,VIN,input,DAC3
+A4,RF,RF driver,2,VANA,power_in,VANA
+A4,RF,RF driver,3,GND,power_in,GND
+A4,RF,RF driver,4,RF,output,RF3
+A5,RF,RF driver,1,VIN,input,DAC4
+A5,RF,RF driver,2,VANA,power_in,VANA
+A5,RF,RF driver,3,GND,power_in,GND
+A5,RF,RF driver,4,RF,output,RF4
+A6,RF,RF driver,1,VIN,input,DAC5
+A6,RF,RF driver,2,VANA,power_in,VANA
+A6,RF,RF driver,3,GND,power_in,GND
+A6,RF,RF driver,4,RF,output,RF5
+A7,RF,RF driver,1,VIN,input,DAC6
+A7,RF,RF driver,2,VANA,power_in,VANA
+A7,RF,RF driver,3,GND,power_in,GND
+A7,RF,RF driver,4,RF,output,RF6
+A8,RF,RF driver,1,VIN,input,DAC7
+A8,RF,RF driver,2,VANA,power_in,VANA
+A8,RF,RF driver,3,GND,power_in,GND
+A8,RF,RF driver,4,RF,output,RF7
+AD1,ADC,8-bit ADC,1,VIN,input,TIA0
+AD1,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD1,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD1,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD1,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD1,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD1,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD1,ADC,8-bit ADC,8,GND,power_in,GND
+AD1,ADC,8-bit ADC,9,Q0,output,DOUT0_0
+AD1,ADC,8-bit ADC,10,Q1,output,DOUT0_1
+AD1,ADC,8-bit ADC,11,Q2,output,DOUT0_2
+AD1,ADC,8-bit ADC,12,Q3,output,DOUT0_3
+AD1,ADC,8-bit ADC,13,Q4,output,DOUT0_4
+AD1,ADC,8-bit ADC,14,Q5,output,DOUT0_5
+AD1,ADC,8-bit ADC,15,Q6,output,DOUT0_6
+AD1,ADC,8-bit ADC,16,Q7,output,DOUT0_7
+AD2,ADC,8-bit ADC,1,VIN,input,TIA1
+AD2,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD2,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD2,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD2,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD2,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD2,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD2,ADC,8-bit ADC,8,GND,power_in,GND
+AD2,ADC,8-bit ADC,9,Q0,output,DOUT1_0
+AD2,ADC,8-bit ADC,10,Q1,output,DOUT1_1
+AD2,ADC,8-bit ADC,11,Q2,output,DOUT1_2
+AD2,ADC,8-bit ADC,12,Q3,output,DOUT1_3
+AD2,ADC,8-bit ADC,13,Q4,output,DOUT1_4
+AD2,ADC,8-bit ADC,14,Q5,output,DOUT1_5
+AD2,ADC,8-bit ADC,15,Q6,output,DOUT1_6
+AD2,ADC,8-bit ADC,16,Q7,output,DOUT1_7
+AD3,ADC,8-bit ADC,1,VIN,input,TIA2
+AD3,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD3,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD3,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD3,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD3,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD3,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD3,ADC,8-bit ADC,8,GND,power_in,GND
+AD3,ADC,8-bit ADC,9,Q0,output,DOUT2_0
+AD3,ADC,8-bit ADC,10,Q1,output,DOUT2_1
+AD3,ADC,8-bit ADC,11,Q2,output,DOUT2_2
+AD3,ADC,8-bit ADC,12,Q3,output,DOUT2_3
+AD3,ADC,8-bit ADC,13,Q4,output,DOUT2_4
+AD3,ADC,8-bit ADC,14,Q5,output,DOUT2_5
+AD3,ADC,8-bit ADC,15,Q6,output,DOUT2_6
+AD3,ADC,8-bit ADC,16,Q7,output,DOUT2_7
+AD4,ADC,8-bit ADC,1,VIN,input,TIA3
+AD4,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD4,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD4,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD4,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD4,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD4,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD4,ADC,8-bit ADC,8,GND,power_in,GND
+AD4,ADC,8-bit ADC,9,Q0,output,DOUT3_0
+AD4,ADC,8-bit ADC,10,Q1,output,DOUT3_1
+AD4,ADC,8-bit ADC,11,Q2,output,DOUT3_2
+AD4,ADC,8-bit ADC,12,Q3,output,DOUT3_3
+AD4,ADC,8-bit ADC,13,Q4,output,DOUT3_4
+AD4,ADC,8-bit ADC,14,Q5,output,DOUT3_5
+AD4,ADC,8-bit ADC,15,Q6,output,DOUT3_6
+AD4,ADC,8-bit ADC,16,Q7,output,DOUT3_7
+AD5,ADC,8-bit ADC,1,VIN,input,TIA4
+AD5,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD5,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD5,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD5,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD5,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD5,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD5,ADC,8-bit ADC,8,GND,power_in,GND
+AD5,ADC,8-bit ADC,9,Q0,output,DOUT4_0
+AD5,ADC,8-bit ADC,10,Q1,output,DOUT4_1
+AD5,ADC,8-bit ADC,11,Q2,output,DOUT4_2
+AD5,ADC,8-bit ADC,12,Q3,output,DOUT4_3
+AD5,ADC,8-bit ADC,13,Q4,output,DOUT4_4
+AD5,ADC,8-bit ADC,14,Q5,output,DOUT4_5
+AD5,ADC,8-bit ADC,15,Q6,output,DOUT4_6
+AD5,ADC,8-bit ADC,16,Q7,output,DOUT4_7
+AD6,ADC,8-bit ADC,1,VIN,input,TIA5
+AD6,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD6,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD6,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD6,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD6,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD6,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD6,ADC,8-bit ADC,8,GND,power_in,GND
+AD6,ADC,8-bit ADC,9,Q0,output,DOUT5_0
+AD6,ADC,8-bit ADC,10,Q1,output,DOUT5_1
+AD6,ADC,8-bit ADC,11,Q2,output,DOUT5_2
+AD6,ADC,8-bit ADC,12,Q3,output,DOUT5_3
+AD6,ADC,8-bit ADC,13,Q4,output,DOUT5_4
+AD6,ADC,8-bit ADC,14,Q5,output,DOUT5_5
+AD6,ADC,8-bit ADC,15,Q6,output,DOUT5_6
+AD6,ADC,8-bit ADC,16,Q7,output,DOUT5_7
+AD7,ADC,8-bit ADC,1,VIN,input,TIA6
+AD7,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD7,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD7,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD7,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD7,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD7,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD7,ADC,8-bit ADC,8,GND,power_in,GND
+AD7,ADC,8-bit ADC,9,Q0,output,DOUT6_0
+AD7,ADC,8-bit ADC,10,Q1,output,DOUT6_1
+AD7,ADC,8-bit ADC,11,Q2,output,DOUT6_2
+AD7,ADC,8-bit ADC,12,Q3,output,DOUT6_3
+AD7,ADC,8-bit ADC,13,Q4,output,DOUT6_4
+AD7,ADC,8-bit ADC,14,Q5,output,DOUT6_5
+AD7,ADC,8-bit ADC,15,Q6,output,DOUT6_6
+AD7,ADC,8-bit ADC,16,Q7,output,DOUT6_7
+AD8,ADC,8-bit ADC,1,VIN,input,TIA7
+AD8,ADC,8-bit ADC,2,CLK,input,ADC_CLK
+AD8,ADC,8-bit ADC,3,EN,input,SAMPLE
+AD8,ADC,8-bit ADC,4,RST_N,input,RST_N
+AD8,ADC,8-bit ADC,5,VDD,power_in,VDD
+AD8,ADC,8-bit ADC,6,VANA,power_in,VANA
+AD8,ADC,8-bit ADC,7,VREF,power_in,VREF
+AD8,ADC,8-bit ADC,8,GND,power_in,GND
+AD8,ADC,8-bit ADC,9,Q0,output,DOUT7_0
+AD8,ADC,8-bit ADC,10,Q1,output,DOUT7_1
+AD8,ADC,8-bit ADC,11,Q2,output,DOUT7_2
+AD8,ADC,8-bit ADC,12,Q3,output,DOUT7_3
+AD8,ADC,8-bit ADC,13,Q4,output,DOUT7_4
+AD8,ADC,8-bit ADC,14,Q5,output,DOUT7_5
+AD8,ADC,8-bit ADC,15,Q6,output,DOUT7_6
+AD8,ADC,8-bit ADC,16,Q7,output,DOUT7_7
+DA1,DAC,LUT + 8-bit DAC,1,D0,input,DIN0_0
+DA1,DAC,LUT + 8-bit DAC,2,D1,input,DIN0_1
+DA1,DAC,LUT + 8-bit DAC,3,D2,input,DIN0_2
+DA1,DAC,LUT + 8-bit DAC,4,D3,input,DIN0_3
+DA1,DAC,LUT + 8-bit DAC,5,D4,input,DIN0_4
+DA1,DAC,LUT + 8-bit DAC,6,D5,input,DIN0_5
+DA1,DAC,LUT + 8-bit DAC,7,D6,input,DIN0_6
+DA1,DAC,LUT + 8-bit DAC,8,D7,input,DIN0_7
+DA1,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA1,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA1,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA1,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA1,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA1,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA1,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA1,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC0
+DA2,DAC,LUT + 8-bit DAC,1,D0,input,DIN1_0
+DA2,DAC,LUT + 8-bit DAC,2,D1,input,DIN1_1
+DA2,DAC,LUT + 8-bit DAC,3,D2,input,DIN1_2
+DA2,DAC,LUT + 8-bit DAC,4,D3,input,DIN1_3
+DA2,DAC,LUT + 8-bit DAC,5,D4,input,DIN1_4
+DA2,DAC,LUT + 8-bit DAC,6,D5,input,DIN1_5
+DA2,DAC,LUT + 8-bit DAC,7,D6,input,DIN1_6
+DA2,DAC,LUT + 8-bit DAC,8,D7,input,DIN1_7
+DA2,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA2,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA2,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA2,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA2,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA2,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA2,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA2,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC1
+DA3,DAC,LUT + 8-bit DAC,1,D0,input,DIN2_0
+DA3,DAC,LUT + 8-bit DAC,2,D1,input,DIN2_1
+DA3,DAC,LUT + 8-bit DAC,3,D2,input,DIN2_2
+DA3,DAC,LUT + 8-bit DAC,4,D3,input,DIN2_3
+DA3,DAC,LUT + 8-bit DAC,5,D4,input,DIN2_4
+DA3,DAC,LUT + 8-bit DAC,6,D5,input,DIN2_5
+DA3,DAC,LUT + 8-bit DAC,7,D6,input,DIN2_6
+DA3,DAC,LUT + 8-bit DAC,8,D7,input,DIN2_7
+DA3,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA3,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA3,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA3,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA3,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA3,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA3,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA3,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC2
+DA4,DAC,LUT + 8-bit DAC,1,D0,input,DIN3_0
+DA4,DAC,LUT + 8-bit DAC,2,D1,input,DIN3_1
+DA4,DAC,LUT + 8-bit DAC,3,D2,input,DIN3_2
+DA4,DAC,LUT + 8-bit DAC,4,D3,input,DIN3_3
+DA4,DAC,LUT + 8-bit DAC,5,D4,input,DIN3_4
+DA4,DAC,LUT + 8-bit DAC,6,D5,input,DIN3_5
+DA4,DAC,LUT + 8-bit DAC,7,D6,input,DIN3_6
+DA4,DAC,LUT + 8-bit DAC,8,D7,input,DIN3_7
+DA4,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA4,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA4,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA4,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA4,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA4,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA4,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA4,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC3
+DA5,DAC,LUT + 8-bit DAC,1,D0,input,DIN4_0
+DA5,DAC,LUT + 8-bit DAC,2,D1,input,DIN4_1
+DA5,DAC,LUT + 8-bit DAC,3,D2,input,DIN4_2
+DA5,DAC,LUT + 8-bit DAC,4,D3,input,DIN4_3
+DA5,DAC,LUT + 8-bit DAC,5,D4,input,DIN4_4
+DA5,DAC,LUT + 8-bit DAC,6,D5,input,DIN4_5
+DA5,DAC,LUT + 8-bit DAC,7,D6,input,DIN4_6
+DA5,DAC,LUT + 8-bit DAC,8,D7,input,DIN4_7
+DA5,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA5,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA5,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA5,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA5,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA5,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA5,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA5,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC4
+DA6,DAC,LUT + 8-bit DAC,1,D0,input,DIN5_0
+DA6,DAC,LUT + 8-bit DAC,2,D1,input,DIN5_1
+DA6,DAC,LUT + 8-bit DAC,3,D2,input,DIN5_2
+DA6,DAC,LUT + 8-bit DAC,4,D3,input,DIN5_3
+DA6,DAC,LUT + 8-bit DAC,5,D4,input,DIN5_4
+DA6,DAC,LUT + 8-bit DAC,6,D5,input,DIN5_5
+DA6,DAC,LUT + 8-bit DAC,7,D6,input,DIN5_6
+DA6,DAC,LUT + 8-bit DAC,8,D7,input,DIN5_7
+DA6,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA6,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA6,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA6,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA6,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA6,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA6,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA6,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC5
+DA7,DAC,LUT + 8-bit DAC,1,D0,input,DIN6_0
+DA7,DAC,LUT + 8-bit DAC,2,D1,input,DIN6_1
+DA7,DAC,LUT + 8-bit DAC,3,D2,input,DIN6_2
+DA7,DAC,LUT + 8-bit DAC,4,D3,input,DIN6_3
+DA7,DAC,LUT + 8-bit DAC,5,D4,input,DIN6_4
+DA7,DAC,LUT + 8-bit DAC,6,D5,input,DIN6_5
+DA7,DAC,LUT + 8-bit DAC,7,D6,input,DIN6_6
+DA7,DAC,LUT + 8-bit DAC,8,D7,input,DIN6_7
+DA7,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA7,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA7,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA7,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA7,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA7,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA7,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA7,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC6
+DA8,DAC,LUT + 8-bit DAC,1,D0,input,DIN7_0
+DA8,DAC,LUT + 8-bit DAC,2,D1,input,DIN7_1
+DA8,DAC,LUT + 8-bit DAC,3,D2,input,DIN7_2
+DA8,DAC,LUT + 8-bit DAC,4,D3,input,DIN7_3
+DA8,DAC,LUT + 8-bit DAC,5,D4,input,DIN7_4
+DA8,DAC,LUT + 8-bit DAC,6,D5,input,DIN7_5
+DA8,DAC,LUT + 8-bit DAC,7,D6,input,DIN7_6
+DA8,DAC,LUT + 8-bit DAC,8,D7,input,DIN7_7
+DA8,DAC,LUT + 8-bit DAC,9,CLK,input,DAC_CLK
+DA8,DAC,LUT + 8-bit DAC,10,EN,input,ISSUE
+DA8,DAC,LUT + 8-bit DAC,11,RST_N,input,RST_N
+DA8,DAC,LUT + 8-bit DAC,12,VDD,power_in,VDD
+DA8,DAC,LUT + 8-bit DAC,13,VANA,power_in,VANA
+DA8,DAC,LUT + 8-bit DAC,14,VREF,power_in,VREF
+DA8,DAC,LUT + 8-bit DAC,15,GND,power_in,GND
+DA8,DAC,LUT + 8-bit DAC,16,VOUT,output,DAC7
+J1,Supply,External supply,1,VIN5,power_out,VIN5
+J1,Supply,External supply,2,GND,power_out,GND
+LD1,CW,CW 1548 nm,1,ISET,input,ILD0
+LD1,CW,CW 1548 nm,2,GND,power_in,GND
+LD1,CW,CW 1548 nm,3,LIGHT,output,O_CW0
+LD2,CW,CW 1550 nm,1,ISET,input,ILD1
+LD2,CW,CW 1550 nm,2,GND,power_in,GND
+LD2,CW,CW 1550 nm,3,LIGHT,output,O_CW1
+LD3,CW,CW 1552 nm,1,ISET,input,ILD2
+LD3,CW,CW 1552 nm,2,GND,power_in,GND
+LD3,CW,CW 1552 nm,3,LIGHT,output,O_CW2
+LD4,CW,CW 1554 nm,1,ISET,input,ILD3
+LD4,CW,CW 1554 nm,2,GND,power_in,GND
+LD4,CW,CW 1554 nm,3,LIGHT,output,O_CW3
+LD5,CW,CW 1556 nm,1,ISET,input,ILD4
+LD5,CW,CW 1556 nm,2,GND,power_in,GND
+LD5,CW,CW 1556 nm,3,LIGHT,output,O_CW4
+LD6,CW,CW 1558 nm,1,ISET,input,ILD5
+LD6,CW,CW 1558 nm,2,GND,power_in,GND
+LD6,CW,CW 1558 nm,3,LIGHT,output,O_CW5
+LD7,CW,CW 1560 nm,1,ISET,input,ILD6
+LD7,CW,CW 1560 nm,2,GND,power_in,GND
+LD7,CW,CW 1560 nm,3,LIGHT,output,O_CW6
+LD8,CW,CW 1562 nm,1,ISET,input,ILD7
+LD8,CW,CW 1562 nm,2,GND,power_in,GND
+LD8,CW,CW 1562 nm,3,LIGHT,output,O_CW7
+M1,MZM,TFLN MZM,1,RF,input,RF0
+M1,MZM,TFLN MZM,2,LIGHT,input,O_CW0
+M1,MZM,TFLN MZM,3,BIAS,input,BIAS0
+M1,MZM,TFLN MZM,4,GND,power_in,GND
+M1,MZM,TFLN MZM,5,MOD,output,O_MOD0
+M2,MZM,TFLN MZM,1,RF,input,RF1
+M2,MZM,TFLN MZM,2,LIGHT,input,O_CW1
+M2,MZM,TFLN MZM,3,BIAS,input,BIAS1
+M2,MZM,TFLN MZM,4,GND,power_in,GND
+M2,MZM,TFLN MZM,5,MOD,output,O_MOD1
+M3,MZM,TFLN MZM,1,RF,input,RF2
+M3,MZM,TFLN MZM,2,LIGHT,input,O_CW2
+M3,MZM,TFLN MZM,3,BIAS,input,BIAS2
+M3,MZM,TFLN MZM,4,GND,power_in,GND
+M3,MZM,TFLN MZM,5,MOD,output,O_MOD2
+M4,MZM,TFLN MZM,1,RF,input,RF3
+M4,MZM,TFLN MZM,2,LIGHT,input,O_CW3
+M4,MZM,TFLN MZM,3,BIAS,input,BIAS3
+M4,MZM,TFLN MZM,4,GND,power_in,GND
+M4,MZM,TFLN MZM,5,MOD,output,O_MOD3
+M5,MZM,TFLN MZM,1,RF,input,RF4
+M5,MZM,TFLN MZM,2,LIGHT,input,O_CW4
+M5,MZM,TFLN MZM,3,BIAS,input,BIAS4
+M5,MZM,TFLN MZM,4,GND,power_in,GND
+M5,MZM,TFLN MZM,5,MOD,output,O_MOD4
+M6,MZM,TFLN MZM,1,RF,input,RF5
+M6,MZM,TFLN MZM,2,LIGHT,input,O_CW5
+M6,MZM,TFLN MZM,3,BIAS,input,BIAS5
+M6,MZM,TFLN MZM,4,GND,power_in,GND
+M6,MZM,TFLN MZM,5,MOD,output,O_MOD5
+M7,MZM,TFLN MZM,1,RF,input,RF6
+M7,MZM,TFLN MZM,2,LIGHT,input,O_CW6
+M7,MZM,TFLN MZM,3,BIAS,input,BIAS6
+M7,MZM,TFLN MZM,4,GND,power_in,GND
+M7,MZM,TFLN MZM,5,MOD,output,O_MOD6
+M8,MZM,TFLN MZM,1,RF,input,RF7
+M8,MZM,TFLN MZM,2,LIGHT,input,O_CW7
+M8,MZM,TFLN MZM,3,BIAS,input,BIAS7
+M8,MZM,TFLN MZM,4,GND,power_in,GND
+M8,MZM,TFLN MZM,5,MOD,output,O_MOD7
+MX1,Mux,WDM P0,1,L0,input,O_P00
+MX1,Mux,WDM P0,2,L1,input,O_P01
+MX1,Mux,WDM P0,3,L2,input,O_P02
+MX1,Mux,WDM P0,4,L3,input,O_P03
+MX1,Mux,WDM P0,5,L4,input,O_P04
+MX1,Mux,WDM P0,6,L5,input,O_P05
+MX1,Mux,WDM P0,7,L6,input,O_P06
+MX1,Mux,WDM P0,8,L7,input,O_P07
+MX1,Mux,WDM P0,9,SUM,output,O_P0
+MX10,Mux,WDM N4,1,L0,input,O_N40
+MX10,Mux,WDM N4,2,L1,input,O_N41
+MX10,Mux,WDM N4,3,L2,input,O_N42
+MX10,Mux,WDM N4,4,L3,input,O_N43
+MX10,Mux,WDM N4,5,L4,input,O_N44
+MX10,Mux,WDM N4,6,L5,input,O_N45
+MX10,Mux,WDM N4,7,L6,input,O_N46
+MX10,Mux,WDM N4,8,L7,input,O_N47
+MX10,Mux,WDM N4,9,SUM,output,O_N4
+MX11,Mux,WDM P5,1,L0,input,O_P50
+MX11,Mux,WDM P5,2,L1,input,O_P51
+MX11,Mux,WDM P5,3,L2,input,O_P52
+MX11,Mux,WDM P5,4,L3,input,O_P53
+MX11,Mux,WDM P5,5,L4,input,O_P54
+MX11,Mux,WDM P5,6,L5,input,O_P55
+MX11,Mux,WDM P5,7,L6,input,O_P56
+MX11,Mux,WDM P5,8,L7,input,O_P57
+MX11,Mux,WDM P5,9,SUM,output,O_P5
+MX12,Mux,WDM N5,1,L0,input,O_N50
+MX12,Mux,WDM N5,2,L1,input,O_N51
+MX12,Mux,WDM N5,3,L2,input,O_N52
+MX12,Mux,WDM N5,4,L3,input,O_N53
+MX12,Mux,WDM N5,5,L4,input,O_N54
+MX12,Mux,WDM N5,6,L5,input,O_N55
+MX12,Mux,WDM N5,7,L6,input,O_N56
+MX12,Mux,WDM N5,8,L7,input,O_N57
+MX12,Mux,WDM N5,9,SUM,output,O_N5
+MX13,Mux,WDM P6,1,L0,input,O_P60
+MX13,Mux,WDM P6,2,L1,input,O_P61
+MX13,Mux,WDM P6,3,L2,input,O_P62
+MX13,Mux,WDM P6,4,L3,input,O_P63
+MX13,Mux,WDM P6,5,L4,input,O_P64
+MX13,Mux,WDM P6,6,L5,input,O_P65
+MX13,Mux,WDM P6,7,L6,input,O_P66
+MX13,Mux,WDM P6,8,L7,input,O_P67
+MX13,Mux,WDM P6,9,SUM,output,O_P6
+MX14,Mux,WDM N6,1,L0,input,O_N60
+MX14,Mux,WDM N6,2,L1,input,O_N61
+MX14,Mux,WDM N6,3,L2,input,O_N62
+MX14,Mux,WDM N6,4,L3,input,O_N63
+MX14,Mux,WDM N6,5,L4,input,O_N64
+MX14,Mux,WDM N6,6,L5,input,O_N65
+MX14,Mux,WDM N6,7,L6,input,O_N66
+MX14,Mux,WDM N6,8,L7,input,O_N67
+MX14,Mux,WDM N6,9,SUM,output,O_N6
+MX15,Mux,WDM P7,1,L0,input,O_P70
+MX15,Mux,WDM P7,2,L1,input,O_P71
+MX15,Mux,WDM P7,3,L2,input,O_P72
+MX15,Mux,WDM P7,4,L3,input,O_P73
+MX15,Mux,WDM P7,5,L4,input,O_P74
+MX15,Mux,WDM P7,6,L5,input,O_P75
+MX15,Mux,WDM P7,7,L6,input,O_P76
+MX15,Mux,WDM P7,8,L7,input,O_P77
+MX15,Mux,WDM P7,9,SUM,output,O_P7
+MX16,Mux,WDM N7,1,L0,input,O_N70
+MX16,Mux,WDM N7,2,L1,input,O_N71
+MX16,Mux,WDM N7,3,L2,input,O_N72
+MX16,Mux,WDM N7,4,L3,input,O_N73
+MX16,Mux,WDM N7,5,L4,input,O_N74
+MX16,Mux,WDM N7,6,L5,input,O_N75
+MX16,Mux,WDM N7,7,L6,input,O_N76
+MX16,Mux,WDM N7,8,L7,input,O_N77
+MX16,Mux,WDM N7,9,SUM,output,O_N7
+MX2,Mux,WDM N0,1,L0,input,O_N00
+MX2,Mux,WDM N0,2,L1,input,O_N01
+MX2,Mux,WDM N0,3,L2,input,O_N02
+MX2,Mux,WDM N0,4,L3,input,O_N03
+MX2,Mux,WDM N0,5,L4,input,O_N04
+MX2,Mux,WDM N0,6,L5,input,O_N05
+MX2,Mux,WDM N0,7,L6,input,O_N06
+MX2,Mux,WDM N0,8,L7,input,O_N07
+MX2,Mux,WDM N0,9,SUM,output,O_N0
+MX3,Mux,WDM P1,1,L0,input,O_P10
+MX3,Mux,WDM P1,2,L1,input,O_P11
+MX3,Mux,WDM P1,3,L2,input,O_P12
+MX3,Mux,WDM P1,4,L3,input,O_P13
+MX3,Mux,WDM P1,5,L4,input,O_P14
+MX3,Mux,WDM P1,6,L5,input,O_P15
+MX3,Mux,WDM P1,7,L6,input,O_P16
+MX3,Mux,WDM P1,8,L7,input,O_P17
+MX3,Mux,WDM P1,9,SUM,output,O_P1
+MX4,Mux,WDM N1,1,L0,input,O_N10
+MX4,Mux,WDM N1,2,L1,input,O_N11
+MX4,Mux,WDM N1,3,L2,input,O_N12
+MX4,Mux,WDM N1,4,L3,input,O_N13
+MX4,Mux,WDM N1,5,L4,input,O_N14
+MX4,Mux,WDM N1,6,L5,input,O_N15
+MX4,Mux,WDM N1,7,L6,input,O_N16
+MX4,Mux,WDM N1,8,L7,input,O_N17
+MX4,Mux,WDM N1,9,SUM,output,O_N1
+MX5,Mux,WDM P2,1,L0,input,O_P20
+MX5,Mux,WDM P2,2,L1,input,O_P21
+MX5,Mux,WDM P2,3,L2,input,O_P22
+MX5,Mux,WDM P2,4,L3,input,O_P23
+MX5,Mux,WDM P2,5,L4,input,O_P24
+MX5,Mux,WDM P2,6,L5,input,O_P25
+MX5,Mux,WDM P2,7,L6,input,O_P26
+MX5,Mux,WDM P2,8,L7,input,O_P27
+MX5,Mux,WDM P2,9,SUM,output,O_P2
+MX6,Mux,WDM N2,1,L0,input,O_N20
+MX6,Mux,WDM N2,2,L1,input,O_N21
+MX6,Mux,WDM N2,3,L2,input,O_N22
+MX6,Mux,WDM N2,4,L3,input,O_N23
+MX6,Mux,WDM N2,5,L4,input,O_N24
+MX6,Mux,WDM N2,6,L5,input,O_N25
+MX6,Mux,WDM N2,7,L6,input,O_N26
+MX6,Mux,WDM N2,8,L7,input,O_N27
+MX6,Mux,WDM N2,9,SUM,output,O_N2
+MX7,Mux,WDM P3,1,L0,input,O_P30
+MX7,Mux,WDM P3,2,L1,input,O_P31
+MX7,Mux,WDM P3,3,L2,input,O_P32
+MX7,Mux,WDM P3,4,L3,input,O_P33
+MX7,Mux,WDM P3,5,L4,input,O_P34
+MX7,Mux,WDM P3,6,L5,input,O_P35
+MX7,Mux,WDM P3,7,L6,input,O_P36
+MX7,Mux,WDM P3,8,L7,input,O_P37
+MX7,Mux,WDM P3,9,SUM,output,O_P3
+MX8,Mux,WDM N3,1,L0,input,O_N30
+MX8,Mux,WDM N3,2,L1,input,O_N31
+MX8,Mux,WDM N3,3,L2,input,O_N32
+MX8,Mux,WDM N3,4,L3,input,O_N33
+MX8,Mux,WDM N3,5,L4,input,O_N34
+MX8,Mux,WDM N3,6,L5,input,O_N35
+MX8,Mux,WDM N3,7,L6,input,O_N36
+MX8,Mux,WDM N3,8,L7,input,O_N37
+MX8,Mux,WDM N3,9,SUM,output,O_N3
+MX9,Mux,WDM P4,1,L0,input,O_P40
+MX9,Mux,WDM P4,2,L1,input,O_P41
+MX9,Mux,WDM P4,3,L2,input,O_P42
+MX9,Mux,WDM P4,4,L3,input,O_P43
+MX9,Mux,WDM P4,5,L4,input,O_P44
+MX9,Mux,WDM P4,6,L5,input,O_P45
+MX9,Mux,WDM P4,7,L6,input,O_P46
+MX9,Mux,WDM P4,8,L7,input,O_P47
+MX9,Mux,WDM P4,9,SUM,output,O_P4
+PD1,Detector,InGaAs PIN,1,LIGHT,input,O_P0
+PD1,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD1,Detector,InGaAs PIN,3,I,output,IP0
+PD10,Detector,InGaAs PIN,1,LIGHT,input,O_N4
+PD10,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD10,Detector,InGaAs PIN,3,I,output,IN4
+PD11,Detector,InGaAs PIN,1,LIGHT,input,O_P5
+PD11,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD11,Detector,InGaAs PIN,3,I,output,IP5
+PD12,Detector,InGaAs PIN,1,LIGHT,input,O_N5
+PD12,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD12,Detector,InGaAs PIN,3,I,output,IN5
+PD13,Detector,InGaAs PIN,1,LIGHT,input,O_P6
+PD13,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD13,Detector,InGaAs PIN,3,I,output,IP6
+PD14,Detector,InGaAs PIN,1,LIGHT,input,O_N6
+PD14,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD14,Detector,InGaAs PIN,3,I,output,IN6
+PD15,Detector,InGaAs PIN,1,LIGHT,input,O_P7
+PD15,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD15,Detector,InGaAs PIN,3,I,output,IP7
+PD16,Detector,InGaAs PIN,1,LIGHT,input,O_N7
+PD16,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD16,Detector,InGaAs PIN,3,I,output,IN7
+PD2,Detector,InGaAs PIN,1,LIGHT,input,O_N0
+PD2,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD2,Detector,InGaAs PIN,3,I,output,IN0
+PD3,Detector,InGaAs PIN,1,LIGHT,input,O_P1
+PD3,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD3,Detector,InGaAs PIN,3,I,output,IP1
+PD4,Detector,InGaAs PIN,1,LIGHT,input,O_N1
+PD4,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD4,Detector,InGaAs PIN,3,I,output,IN1
+PD5,Detector,InGaAs PIN,1,LIGHT,input,O_P2
+PD5,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD5,Detector,InGaAs PIN,3,I,output,IP2
+PD6,Detector,InGaAs PIN,1,LIGHT,input,O_N2
+PD6,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD6,Detector,InGaAs PIN,3,I,output,IN2
+PD7,Detector,InGaAs PIN,1,LIGHT,input,O_P3
+PD7,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD7,Detector,InGaAs PIN,3,I,output,IP3
+PD8,Detector,InGaAs PIN,1,LIGHT,input,O_N3
+PD8,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD8,Detector,InGaAs PIN,3,I,output,IN3
+PD9,Detector,InGaAs PIN,1,LIGHT,input,O_P4
+PD9,Detector,InGaAs PIN,2,VPD,power_in,VPD
+PD9,Detector,InGaAs PIN,3,I,output,IP4
+S1,Split,1 to 8 splitter,1,IN,input,O_MOD0
+S1,Split,1 to 8 splitter,2,OUT0,output,O_S00
+S1,Split,1 to 8 splitter,3,OUT1,output,O_S10
+S1,Split,1 to 8 splitter,4,OUT2,output,O_S20
+S1,Split,1 to 8 splitter,5,OUT3,output,O_S30
+S1,Split,1 to 8 splitter,6,OUT4,output,O_S40
+S1,Split,1 to 8 splitter,7,OUT5,output,O_S50
+S1,Split,1 to 8 splitter,8,OUT6,output,O_S60
+S1,Split,1 to 8 splitter,9,OUT7,output,O_S70
+S2,Split,1 to 8 splitter,1,IN,input,O_MOD1
+S2,Split,1 to 8 splitter,2,OUT0,output,O_S01
+S2,Split,1 to 8 splitter,3,OUT1,output,O_S11
+S2,Split,1 to 8 splitter,4,OUT2,output,O_S21
+S2,Split,1 to 8 splitter,5,OUT3,output,O_S31
+S2,Split,1 to 8 splitter,6,OUT4,output,O_S41
+S2,Split,1 to 8 splitter,7,OUT5,output,O_S51
+S2,Split,1 to 8 splitter,8,OUT6,output,O_S61
+S2,Split,1 to 8 splitter,9,OUT7,output,O_S71
+S3,Split,1 to 8 splitter,1,IN,input,O_MOD2
+S3,Split,1 to 8 splitter,2,OUT0,output,O_S02
+S3,Split,1 to 8 splitter,3,OUT1,output,O_S12
+S3,Split,1 to 8 splitter,4,OUT2,output,O_S22
+S3,Split,1 to 8 splitter,5,OUT3,output,O_S32
+S3,Split,1 to 8 splitter,6,OUT4,output,O_S42
+S3,Split,1 to 8 splitter,7,OUT5,output,O_S52
+S3,Split,1 to 8 splitter,8,OUT6,output,O_S62
+S3,Split,1 to 8 splitter,9,OUT7,output,O_S72
+S4,Split,1 to 8 splitter,1,IN,input,O_MOD3
+S4,Split,1 to 8 splitter,2,OUT0,output,O_S03
+S4,Split,1 to 8 splitter,3,OUT1,output,O_S13
+S4,Split,1 to 8 splitter,4,OUT2,output,O_S23
+S4,Split,1 to 8 splitter,5,OUT3,output,O_S33
+S4,Split,1 to 8 splitter,6,OUT4,output,O_S43
+S4,Split,1 to 8 splitter,7,OUT5,output,O_S53
+S4,Split,1 to 8 splitter,8,OUT6,output,O_S63
+S4,Split,1 to 8 splitter,9,OUT7,output,O_S73
+S5,Split,1 to 8 splitter,1,IN,input,O_MOD4
+S5,Split,1 to 8 splitter,2,OUT0,output,O_S04
+S5,Split,1 to 8 splitter,3,OUT1,output,O_S14
+S5,Split,1 to 8 splitter,4,OUT2,output,O_S24
+S5,Split,1 to 8 splitter,5,OUT3,output,O_S34
+S5,Split,1 to 8 splitter,6,OUT4,output,O_S44
+S5,Split,1 to 8 splitter,7,OUT5,output,O_S54
+S5,Split,1 to 8 splitter,8,OUT6,output,O_S64
+S5,Split,1 to 8 splitter,9,OUT7,output,O_S74
+S6,Split,1 to 8 splitter,1,IN,input,O_MOD5
+S6,Split,1 to 8 splitter,2,OUT0,output,O_S05
+S6,Split,1 to 8 splitter,3,OUT1,output,O_S15
+S6,Split,1 to 8 splitter,4,OUT2,output,O_S25
+S6,Split,1 to 8 splitter,5,OUT3,output,O_S35
+S6,Split,1 to 8 splitter,6,OUT4,output,O_S45
+S6,Split,1 to 8 splitter,7,OUT5,output,O_S55
+S6,Split,1 to 8 splitter,8,OUT6,output,O_S65
+S6,Split,1 to 8 splitter,9,OUT7,output,O_S75
+S7,Split,1 to 8 splitter,1,IN,input,O_MOD6
+S7,Split,1 to 8 splitter,2,OUT0,output,O_S06
+S7,Split,1 to 8 splitter,3,OUT1,output,O_S16
+S7,Split,1 to 8 splitter,4,OUT2,output,O_S26
+S7,Split,1 to 8 splitter,5,OUT3,output,O_S36
+S7,Split,1 to 8 splitter,6,OUT4,output,O_S46
+S7,Split,1 to 8 splitter,7,OUT5,output,O_S56
+S7,Split,1 to 8 splitter,8,OUT6,output,O_S66
+S7,Split,1 to 8 splitter,9,OUT7,output,O_S76
+S8,Split,1 to 8 splitter,1,IN,input,O_MOD7
+S8,Split,1 to 8 splitter,2,OUT0,output,O_S07
+S8,Split,1 to 8 splitter,3,OUT1,output,O_S17
+S8,Split,1 to 8 splitter,4,OUT2,output,O_S27
+S8,Split,1 to 8 splitter,5,OUT3,output,O_S37
+S8,Split,1 to 8 splitter,6,OUT4,output,O_S47
+S8,Split,1 to 8 splitter,7,OUT5,output,O_S57
+S8,Split,1 to 8 splitter,8,OUT6,output,O_S67
+S8,Split,1 to 8 splitter,9,OUT7,output,O_S77
+T1,TIA,Balanced TIA,1,IP,input,IP0
+T1,TIA,Balanced TIA,2,IN,input,IN0
+T1,TIA,Balanced TIA,3,VANA,power_in,VANA
+T1,TIA,Balanced TIA,4,GND,power_in,GND
+T1,TIA,Balanced TIA,5,VOUT,output,TIA0
+T2,TIA,Balanced TIA,1,IP,input,IP1
+T2,TIA,Balanced TIA,2,IN,input,IN1
+T2,TIA,Balanced TIA,3,VANA,power_in,VANA
+T2,TIA,Balanced TIA,4,GND,power_in,GND
+T2,TIA,Balanced TIA,5,VOUT,output,TIA1
+T3,TIA,Balanced TIA,1,IP,input,IP2
+T3,TIA,Balanced TIA,2,IN,input,IN2
+T3,TIA,Balanced TIA,3,VANA,power_in,VANA
+T3,TIA,Balanced TIA,4,GND,power_in,GND
+T3,TIA,Balanced TIA,5,VOUT,output,TIA2
+T4,TIA,Balanced TIA,1,IP,input,IP3
+T4,TIA,Balanced TIA,2,IN,input,IN3
+T4,TIA,Balanced TIA,3,VANA,power_in,VANA
+T4,TIA,Balanced TIA,4,GND,power_in,GND
+T4,TIA,Balanced TIA,5,VOUT,output,TIA3
+T5,TIA,Balanced TIA,1,IP,input,IP4
+T5,TIA,Balanced TIA,2,IN,input,IN4
+T5,TIA,Balanced TIA,3,VANA,power_in,VANA
+T5,TIA,Balanced TIA,4,GND,power_in,GND
+T5,TIA,Balanced TIA,5,VOUT,output,TIA4
+T6,TIA,Balanced TIA,1,IP,input,IP5
+T6,TIA,Balanced TIA,2,IN,input,IN5
+T6,TIA,Balanced TIA,3,VANA,power_in,VANA
+T6,TIA,Balanced TIA,4,GND,power_in,GND
+T6,TIA,Balanced TIA,5,VOUT,output,TIA5
+T7,TIA,Balanced TIA,1,IP,input,IP6
+T7,TIA,Balanced TIA,2,IN,input,IN6
+T7,TIA,Balanced TIA,3,VANA,power_in,VANA
+T7,TIA,Balanced TIA,4,GND,power_in,GND
+T7,TIA,Balanced TIA,5,VOUT,output,TIA6
+T8,TIA,Balanced TIA,1,IP,input,IP7
+T8,TIA,Balanced TIA,2,IN,input,IN7
+T8,TIA,Balanced TIA,3,VANA,power_in,VANA
+T8,TIA,Balanced TIA,4,GND,power_in,GND
+T8,TIA,Balanced TIA,5,VOUT,output,TIA7
+U1,Host,Host DMA / computer,1,TX0,output,TX0_0
+U1,Host,Host DMA / computer,2,TX1,output,TX0_1
+U1,Host,Host DMA / computer,3,TX2,output,TX0_2
+U1,Host,Host DMA / computer,4,TX3,output,TX0_3
+U1,Host,Host DMA / computer,5,TX4,output,TX0_4
+U1,Host,Host DMA / computer,6,TX5,output,TX0_5
+U1,Host,Host DMA / computer,7,TX6,output,TX0_6
+U1,Host,Host DMA / computer,8,TX7,output,TX0_7
+U1,Host,Host DMA / computer,9,TX8,output,TX1_0
+U1,Host,Host DMA / computer,10,TX9,output,TX1_1
+U1,Host,Host DMA / computer,11,TX10,output,TX1_2
+U1,Host,Host DMA / computer,12,TX11,output,TX1_3
+U1,Host,Host DMA / computer,13,TX12,output,TX1_4
+U1,Host,Host DMA / computer,14,TX13,output,TX1_5
+U1,Host,Host DMA / computer,15,TX14,output,TX1_6
+U1,Host,Host DMA / computer,16,TX15,output,TX1_7
+U1,Host,Host DMA / computer,17,TX16,output,TX2_0
+U1,Host,Host DMA / computer,18,TX17,output,TX2_1
+U1,Host,Host DMA / computer,19,TX18,output,TX2_2
+U1,Host,Host DMA / computer,20,TX19,output,TX2_3
+U1,Host,Host DMA / computer,21,TX20,output,TX2_4
+U1,Host,Host DMA / computer,22,TX21,output,TX2_5
+U1,Host,Host DMA / computer,23,TX22,output,TX2_6
+U1,Host,Host DMA / computer,24,TX23,output,TX2_7
+U1,Host,Host DMA / computer,25,TX24,output,TX3_0
+U1,Host,Host DMA / computer,26,TX25,output,TX3_1
+U1,Host,Host DMA / computer,27,TX26,output,TX3_2
+U1,Host,Host DMA / computer,28,TX27,output,TX3_3
+U1,Host,Host DMA / computer,29,TX28,output,TX3_4
+U1,Host,Host DMA / computer,30,TX29,output,TX3_5
+U1,Host,Host DMA / computer,31,TX30,output,TX3_6
+U1,Host,Host DMA / computer,32,TX31,output,TX3_7
+U1,Host,Host DMA / computer,33,TX32,output,TX4_0
+U1,Host,Host DMA / computer,34,TX33,output,TX4_1
+U1,Host,Host DMA / computer,35,TX34,output,TX4_2
+U1,Host,Host DMA / computer,36,TX35,output,TX4_3
+U1,Host,Host DMA / computer,37,TX36,output,TX4_4
+U1,Host,Host DMA / computer,38,TX37,output,TX4_5
+U1,Host,Host DMA / computer,39,TX38,output,TX4_6
+U1,Host,Host DMA / computer,40,TX39,output,TX4_7
+U1,Host,Host DMA / computer,41,TX40,output,TX5_0
+U1,Host,Host DMA / computer,42,TX41,output,TX5_1
+U1,Host,Host DMA / computer,43,TX42,output,TX5_2
+U1,Host,Host DMA / computer,44,TX43,output,TX5_3
+U1,Host,Host DMA / computer,45,TX44,output,TX5_4
+U1,Host,Host DMA / computer,46,TX45,output,TX5_5
+U1,Host,Host DMA / computer,47,TX46,output,TX5_6
+U1,Host,Host DMA / computer,48,TX47,output,TX5_7
+U1,Host,Host DMA / computer,49,TX48,output,TX6_0
+U1,Host,Host DMA / computer,50,TX49,output,TX6_1
+U1,Host,Host DMA / computer,51,TX50,output,TX6_2
+U1,Host,Host DMA / computer,52,TX51,output,TX6_3
+U1,Host,Host DMA / computer,53,TX52,output,TX6_4
+U1,Host,Host DMA / computer,54,TX53,output,TX6_5
+U1,Host,Host DMA / computer,55,TX54,output,TX6_6
+U1,Host,Host DMA / computer,56,TX55,output,TX6_7
+U1,Host,Host DMA / computer,57,TX56,output,TX7_0
+U1,Host,Host DMA / computer,58,TX57,output,TX7_1
+U1,Host,Host DMA / computer,59,TX58,output,TX7_2
+U1,Host,Host DMA / computer,60,TX59,output,TX7_3
+U1,Host,Host DMA / computer,61,TX60,output,TX7_4
+U1,Host,Host DMA / computer,62,TX61,output,TX7_5
+U1,Host,Host DMA / computer,63,TX62,output,TX7_6
+U1,Host,Host DMA / computer,64,TX63,output,TX7_7
+U1,Host,Host DMA / computer,65,TX_VALID,output,TX_VALID
+U1,Host,Host DMA / computer,66,RX_READY,output,RX_READY
+U1,Host,Host DMA / computer,67,RST_N,output,RST_N
+U1,Host,Host DMA / computer,68,CFG_SCK,output,CFG_SCK
+U1,Host,Host DMA / computer,69,CFG_DATA,output,CFG_DATA
+U1,Host,Host DMA / computer,70,CFG_CS_N,output,CFG_CS_N
+U1,Host,Host DMA / computer,71,RX0,input,RX0_0
+U1,Host,Host DMA / computer,72,RX1,input,RX0_1
+U1,Host,Host DMA / computer,73,RX2,input,RX0_2
+U1,Host,Host DMA / computer,74,RX3,input,RX0_3
+U1,Host,Host DMA / computer,75,RX4,input,RX0_4
+U1,Host,Host DMA / computer,76,RX5,input,RX0_5
+U1,Host,Host DMA / computer,77,RX6,input,RX0_6
+U1,Host,Host DMA / computer,78,RX7,input,RX0_7
+U1,Host,Host DMA / computer,79,RX8,input,RX1_0
+U1,Host,Host DMA / computer,80,RX9,input,RX1_1
+U1,Host,Host DMA / computer,81,RX10,input,RX1_2
+U1,Host,Host DMA / computer,82,RX11,input,RX1_3
+U1,Host,Host DMA / computer,83,RX12,input,RX1_4
+U1,Host,Host DMA / computer,84,RX13,input,RX1_5
+U1,Host,Host DMA / computer,85,RX14,input,RX1_6
+U1,Host,Host DMA / computer,86,RX15,input,RX1_7
+U1,Host,Host DMA / computer,87,RX16,input,RX2_0
+U1,Host,Host DMA / computer,88,RX17,input,RX2_1
+U1,Host,Host DMA / computer,89,RX18,input,RX2_2
+U1,Host,Host DMA / computer,90,RX19,input,RX2_3
+U1,Host,Host DMA / computer,91,RX20,input,RX2_4
+U1,Host,Host DMA / computer,92,RX21,input,RX2_5
+U1,Host,Host DMA / computer,93,RX22,input,RX2_6
+U1,Host,Host DMA / computer,94,RX23,input,RX2_7
+U1,Host,Host DMA / computer,95,RX24,input,RX3_0
+U1,Host,Host DMA / computer,96,RX25,input,RX3_1
+U1,Host,Host DMA / computer,97,RX26,input,RX3_2
+U1,Host,Host DMA / computer,98,RX27,input,RX3_3
+U1,Host,Host DMA / computer,99,RX28,input,RX3_4
+U1,Host,Host DMA / computer,100,RX29,input,RX3_5
+U1,Host,Host DMA / computer,101,RX30,input,RX3_6
+U1,Host,Host DMA / computer,102,RX31,input,RX3_7
+U1,Host,Host DMA / computer,103,RX32,input,RX4_0
+U1,Host,Host DMA / computer,104,RX33,input,RX4_1
+U1,Host,Host DMA / computer,105,RX34,input,RX4_2
+U1,Host,Host DMA / computer,106,RX35,input,RX4_3
+U1,Host,Host DMA / computer,107,RX36,input,RX4_4
+U1,Host,Host DMA / computer,108,RX37,input,RX4_5
+U1,Host,Host DMA / computer,109,RX38,input,RX4_6
+U1,Host,Host DMA / computer,110,RX39,input,RX4_7
+U1,Host,Host DMA / computer,111,RX40,input,RX5_0
+U1,Host,Host DMA / computer,112,RX41,input,RX5_1
+U1,Host,Host DMA / computer,113,RX42,input,RX5_2
+U1,Host,Host DMA / computer,114,RX43,input,RX5_3
+U1,Host,Host DMA / computer,115,RX44,input,RX5_4
+U1,Host,Host DMA / computer,116,RX45,input,RX5_5
+U1,Host,Host DMA / computer,117,RX46,input,RX5_6
+U1,Host,Host DMA / computer,118,RX47,input,RX5_7
+U1,Host,Host DMA / computer,119,RX48,input,RX6_0
+U1,Host,Host DMA / computer,120,RX49,input,RX6_1
+U1,Host,Host DMA / computer,121,RX50,input,RX6_2
+U1,Host,Host DMA / computer,122,RX51,input,RX6_3
+U1,Host,Host DMA / computer,123,RX52,input,RX6_4
+U1,Host,Host DMA / computer,124,RX53,input,RX6_5
+U1,Host,Host DMA / computer,125,RX54,input,RX6_6
+U1,Host,Host DMA / computer,126,RX55,input,RX6_7
+U1,Host,Host DMA / computer,127,RX56,input,RX7_0
+U1,Host,Host DMA / computer,128,RX57,input,RX7_1
+U1,Host,Host DMA / computer,129,RX58,input,RX7_2
+U1,Host,Host DMA / computer,130,RX59,input,RX7_3
+U1,Host,Host DMA / computer,131,RX60,input,RX7_4
+U1,Host,Host DMA / computer,132,RX61,input,RX7_5
+U1,Host,Host DMA / computer,133,RX62,input,RX7_6
+U1,Host,Host DMA / computer,134,RX63,input,RX7_7
+U1,Host,Host DMA / computer,135,RX_VALID,input,RX_VALID
+U1,Host,Host DMA / computer,136,TX_READY,input,TX_READY
+U1,Host,Host DMA / computer,137,CLK,input,SLOT_CLK
+U1,Host,Host DMA / computer,138,VDD,power_in,VDD
+U1,Host,Host DMA / computer,139,GND,power_in,GND
+U2,InputFIFO,Ingress SRAM 64 x 64,1,Q63,output,DIN7_7
+U2,InputFIFO,Ingress SRAM 64 x 64,2,Q62,output,DIN7_6
+U2,InputFIFO,Ingress SRAM 64 x 64,3,Q61,output,DIN7_5
+U2,InputFIFO,Ingress SRAM 64 x 64,4,Q60,output,DIN7_4
+U2,InputFIFO,Ingress SRAM 64 x 64,5,Q59,output,DIN7_3
+U2,InputFIFO,Ingress SRAM 64 x 64,6,Q58,output,DIN7_2
+U2,InputFIFO,Ingress SRAM 64 x 64,7,Q57,output,DIN7_1
+U2,InputFIFO,Ingress SRAM 64 x 64,8,Q56,output,DIN7_0
+U2,InputFIFO,Ingress SRAM 64 x 64,9,Q55,output,DIN6_7
+U2,InputFIFO,Ingress SRAM 64 x 64,10,Q54,output,DIN6_6
+U2,InputFIFO,Ingress SRAM 64 x 64,11,Q53,output,DIN6_5
+U2,InputFIFO,Ingress SRAM 64 x 64,12,Q52,output,DIN6_4
+U2,InputFIFO,Ingress SRAM 64 x 64,13,Q51,output,DIN6_3
+U2,InputFIFO,Ingress SRAM 64 x 64,14,Q50,output,DIN6_2
+U2,InputFIFO,Ingress SRAM 64 x 64,15,Q49,output,DIN6_1
+U2,InputFIFO,Ingress SRAM 64 x 64,16,Q48,output,DIN6_0
+U2,InputFIFO,Ingress SRAM 64 x 64,17,Q47,output,DIN5_7
+U2,InputFIFO,Ingress SRAM 64 x 64,18,Q46,output,DIN5_6
+U2,InputFIFO,Ingress SRAM 64 x 64,19,Q45,output,DIN5_5
+U2,InputFIFO,Ingress SRAM 64 x 64,20,Q44,output,DIN5_4
+U2,InputFIFO,Ingress SRAM 64 x 64,21,Q43,output,DIN5_3
+U2,InputFIFO,Ingress SRAM 64 x 64,22,Q42,output,DIN5_2
+U2,InputFIFO,Ingress SRAM 64 x 64,23,Q41,output,DIN5_1
+U2,InputFIFO,Ingress SRAM 64 x 64,24,Q40,output,DIN5_0
+U2,InputFIFO,Ingress SRAM 64 x 64,25,Q39,output,DIN4_7
+U2,InputFIFO,Ingress SRAM 64 x 64,26,Q38,output,DIN4_6
+U2,InputFIFO,Ingress SRAM 64 x 64,27,Q37,output,DIN4_5
+U2,InputFIFO,Ingress SRAM 64 x 64,28,Q36,output,DIN4_4
+U2,InputFIFO,Ingress SRAM 64 x 64,29,Q35,output,DIN4_3
+U2,InputFIFO,Ingress SRAM 64 x 64,30,Q34,output,DIN4_2
+U2,InputFIFO,Ingress SRAM 64 x 64,31,Q33,output,DIN4_1
+U2,InputFIFO,Ingress SRAM 64 x 64,32,Q32,output,DIN4_0
+U2,InputFIFO,Ingress SRAM 64 x 64,33,Q31,output,DIN3_7
+U2,InputFIFO,Ingress SRAM 64 x 64,34,Q30,output,DIN3_6
+U2,InputFIFO,Ingress SRAM 64 x 64,35,Q29,output,DIN3_5
+U2,InputFIFO,Ingress SRAM 64 x 64,36,Q28,output,DIN3_4
+U2,InputFIFO,Ingress SRAM 64 x 64,37,Q27,output,DIN3_3
+U2,InputFIFO,Ingress SRAM 64 x 64,38,Q26,output,DIN3_2
+U2,InputFIFO,Ingress SRAM 64 x 64,39,Q25,output,DIN3_1
+U2,InputFIFO,Ingress SRAM 64 x 64,40,Q24,output,DIN3_0
+U2,InputFIFO,Ingress SRAM 64 x 64,41,Q23,output,DIN2_7
+U2,InputFIFO,Ingress SRAM 64 x 64,42,Q22,output,DIN2_6
+U2,InputFIFO,Ingress SRAM 64 x 64,43,Q21,output,DIN2_5
+U2,InputFIFO,Ingress SRAM 64 x 64,44,Q20,output,DIN2_4
+U2,InputFIFO,Ingress SRAM 64 x 64,45,Q19,output,DIN2_3
+U2,InputFIFO,Ingress SRAM 64 x 64,46,Q18,output,DIN2_2
+U2,InputFIFO,Ingress SRAM 64 x 64,47,Q17,output,DIN2_1
+U2,InputFIFO,Ingress SRAM 64 x 64,48,Q16,output,DIN2_0
+U2,InputFIFO,Ingress SRAM 64 x 64,49,Q15,output,DIN1_7
+U2,InputFIFO,Ingress SRAM 64 x 64,50,Q14,output,DIN1_6
+U2,InputFIFO,Ingress SRAM 64 x 64,51,Q13,output,DIN1_5
+U2,InputFIFO,Ingress SRAM 64 x 64,52,Q12,output,DIN1_4
+U2,InputFIFO,Ingress SRAM 64 x 64,53,Q11,output,DIN1_3
+U2,InputFIFO,Ingress SRAM 64 x 64,54,Q10,output,DIN1_2
+U2,InputFIFO,Ingress SRAM 64 x 64,55,Q9,output,DIN1_1
+U2,InputFIFO,Ingress SRAM 64 x 64,56,Q8,output,DIN1_0
+U2,InputFIFO,Ingress SRAM 64 x 64,57,Q7,output,DIN0_7
+U2,InputFIFO,Ingress SRAM 64 x 64,58,Q6,output,DIN0_6
+U2,InputFIFO,Ingress SRAM 64 x 64,59,Q5,output,DIN0_5
+U2,InputFIFO,Ingress SRAM 64 x 64,60,Q4,output,DIN0_4
+U2,InputFIFO,Ingress SRAM 64 x 64,61,Q3,output,DIN0_3
+U2,InputFIFO,Ingress SRAM 64 x 64,62,Q2,output,DIN0_2
+U2,InputFIFO,Ingress SRAM 64 x 64,63,Q1,output,DIN0_1
+U2,InputFIFO,Ingress SRAM 64 x 64,64,Q0,output,DIN0_0
+U2,InputFIFO,Ingress SRAM 64 x 64,65,VALID,output,IN_VALID
+U2,InputFIFO,Ingress SRAM 64 x 64,66,POP,input,ISSUE
+U2,InputFIFO,Ingress SRAM 64 x 64,67,D0,input,TX0_0
+U2,InputFIFO,Ingress SRAM 64 x 64,68,D1,input,TX0_1
+U2,InputFIFO,Ingress SRAM 64 x 64,69,D2,input,TX0_2
+U2,InputFIFO,Ingress SRAM 64 x 64,70,D3,input,TX0_3
+U2,InputFIFO,Ingress SRAM 64 x 64,71,D4,input,TX0_4
+U2,InputFIFO,Ingress SRAM 64 x 64,72,D5,input,TX0_5
+U2,InputFIFO,Ingress SRAM 64 x 64,73,D6,input,TX0_6
+U2,InputFIFO,Ingress SRAM 64 x 64,74,D7,input,TX0_7
+U2,InputFIFO,Ingress SRAM 64 x 64,75,D8,input,TX1_0
+U2,InputFIFO,Ingress SRAM 64 x 64,76,D9,input,TX1_1
+U2,InputFIFO,Ingress SRAM 64 x 64,77,D10,input,TX1_2
+U2,InputFIFO,Ingress SRAM 64 x 64,78,D11,input,TX1_3
+U2,InputFIFO,Ingress SRAM 64 x 64,79,D12,input,TX1_4
+U2,InputFIFO,Ingress SRAM 64 x 64,80,D13,input,TX1_5
+U2,InputFIFO,Ingress SRAM 64 x 64,81,D14,input,TX1_6
+U2,InputFIFO,Ingress SRAM 64 x 64,82,D15,input,TX1_7
+U2,InputFIFO,Ingress SRAM 64 x 64,83,D16,input,TX2_0
+U2,InputFIFO,Ingress SRAM 64 x 64,84,D17,input,TX2_1
+U2,InputFIFO,Ingress SRAM 64 x 64,85,D18,input,TX2_2
+U2,InputFIFO,Ingress SRAM 64 x 64,86,D19,input,TX2_3
+U2,InputFIFO,Ingress SRAM 64 x 64,87,D20,input,TX2_4
+U2,InputFIFO,Ingress SRAM 64 x 64,88,D21,input,TX2_5
+U2,InputFIFO,Ingress SRAM 64 x 64,89,D22,input,TX2_6
+U2,InputFIFO,Ingress SRAM 64 x 64,90,D23,input,TX2_7
+U2,InputFIFO,Ingress SRAM 64 x 64,91,D24,input,TX3_0
+U2,InputFIFO,Ingress SRAM 64 x 64,92,D25,input,TX3_1
+U2,InputFIFO,Ingress SRAM 64 x 64,93,D26,input,TX3_2
+U2,InputFIFO,Ingress SRAM 64 x 64,94,D27,input,TX3_3
+U2,InputFIFO,Ingress SRAM 64 x 64,95,D28,input,TX3_4
+U2,InputFIFO,Ingress SRAM 64 x 64,96,D29,input,TX3_5
+U2,InputFIFO,Ingress SRAM 64 x 64,97,D30,input,TX3_6
+U2,InputFIFO,Ingress SRAM 64 x 64,98,D31,input,TX3_7
+U2,InputFIFO,Ingress SRAM 64 x 64,99,D32,input,TX4_0
+U2,InputFIFO,Ingress SRAM 64 x 64,100,D33,input,TX4_1
+U2,InputFIFO,Ingress SRAM 64 x 64,101,D34,input,TX4_2
+U2,InputFIFO,Ingress SRAM 64 x 64,102,D35,input,TX4_3
+U2,InputFIFO,Ingress SRAM 64 x 64,103,D36,input,TX4_4
+U2,InputFIFO,Ingress SRAM 64 x 64,104,D37,input,TX4_5
+U2,InputFIFO,Ingress SRAM 64 x 64,105,D38,input,TX4_6
+U2,InputFIFO,Ingress SRAM 64 x 64,106,D39,input,TX4_7
+U2,InputFIFO,Ingress SRAM 64 x 64,107,D40,input,TX5_0
+U2,InputFIFO,Ingress SRAM 64 x 64,108,D41,input,TX5_1
+U2,InputFIFO,Ingress SRAM 64 x 64,109,D42,input,TX5_2
+U2,InputFIFO,Ingress SRAM 64 x 64,110,D43,input,TX5_3
+U2,InputFIFO,Ingress SRAM 64 x 64,111,D44,input,TX5_4
+U2,InputFIFO,Ingress SRAM 64 x 64,112,D45,input,TX5_5
+U2,InputFIFO,Ingress SRAM 64 x 64,113,D46,input,TX5_6
+U2,InputFIFO,Ingress SRAM 64 x 64,114,D47,input,TX5_7
+U2,InputFIFO,Ingress SRAM 64 x 64,115,D48,input,TX6_0
+U2,InputFIFO,Ingress SRAM 64 x 64,116,D49,input,TX6_1
+U2,InputFIFO,Ingress SRAM 64 x 64,117,D50,input,TX6_2
+U2,InputFIFO,Ingress SRAM 64 x 64,118,D51,input,TX6_3
+U2,InputFIFO,Ingress SRAM 64 x 64,119,D52,input,TX6_4
+U2,InputFIFO,Ingress SRAM 64 x 64,120,D53,input,TX6_5
+U2,InputFIFO,Ingress SRAM 64 x 64,121,D54,input,TX6_6
+U2,InputFIFO,Ingress SRAM 64 x 64,122,D55,input,TX6_7
+U2,InputFIFO,Ingress SRAM 64 x 64,123,D56,input,TX7_0
+U2,InputFIFO,Ingress SRAM 64 x 64,124,D57,input,TX7_1
+U2,InputFIFO,Ingress SRAM 64 x 64,125,D58,input,TX7_2
+U2,InputFIFO,Ingress SRAM 64 x 64,126,D59,input,TX7_3
+U2,InputFIFO,Ingress SRAM 64 x 64,127,D60,input,TX7_4
+U2,InputFIFO,Ingress SRAM 64 x 64,128,D61,input,TX7_5
+U2,InputFIFO,Ingress SRAM 64 x 64,129,D62,input,TX7_6
+U2,InputFIFO,Ingress SRAM 64 x 64,130,D63,input,TX7_7
+U2,InputFIFO,Ingress SRAM 64 x 64,131,PUSH,input,TX_VALID
+U2,InputFIFO,Ingress SRAM 64 x 64,132,READY,output,TX_READY
+U2,InputFIFO,Ingress SRAM 64 x 64,133,CLK,input,SLOT_CLK
+U2,InputFIFO,Ingress SRAM 64 x 64,134,RST_N,input,RST_N
+U2,InputFIFO,Ingress SRAM 64 x 64,135,VDD,power_in,VDD
+U2,InputFIFO,Ingress SRAM 64 x 64,136,GND,power_in,GND
+U3,OutputFIFO,Egress SRAM 64 x 64,1,Q0,output,RX0_0
+U3,OutputFIFO,Egress SRAM 64 x 64,2,Q1,output,RX0_1
+U3,OutputFIFO,Egress SRAM 64 x 64,3,Q2,output,RX0_2
+U3,OutputFIFO,Egress SRAM 64 x 64,4,Q3,output,RX0_3
+U3,OutputFIFO,Egress SRAM 64 x 64,5,Q4,output,RX0_4
+U3,OutputFIFO,Egress SRAM 64 x 64,6,Q5,output,RX0_5
+U3,OutputFIFO,Egress SRAM 64 x 64,7,Q6,output,RX0_6
+U3,OutputFIFO,Egress SRAM 64 x 64,8,Q7,output,RX0_7
+U3,OutputFIFO,Egress SRAM 64 x 64,9,Q8,output,RX1_0
+U3,OutputFIFO,Egress SRAM 64 x 64,10,Q9,output,RX1_1
+U3,OutputFIFO,Egress SRAM 64 x 64,11,Q10,output,RX1_2
+U3,OutputFIFO,Egress SRAM 64 x 64,12,Q11,output,RX1_3
+U3,OutputFIFO,Egress SRAM 64 x 64,13,Q12,output,RX1_4
+U3,OutputFIFO,Egress SRAM 64 x 64,14,Q13,output,RX1_5
+U3,OutputFIFO,Egress SRAM 64 x 64,15,Q14,output,RX1_6
+U3,OutputFIFO,Egress SRAM 64 x 64,16,Q15,output,RX1_7
+U3,OutputFIFO,Egress SRAM 64 x 64,17,Q16,output,RX2_0
+U3,OutputFIFO,Egress SRAM 64 x 64,18,Q17,output,RX2_1
+U3,OutputFIFO,Egress SRAM 64 x 64,19,Q18,output,RX2_2
+U3,OutputFIFO,Egress SRAM 64 x 64,20,Q19,output,RX2_3
+U3,OutputFIFO,Egress SRAM 64 x 64,21,Q20,output,RX2_4
+U3,OutputFIFO,Egress SRAM 64 x 64,22,Q21,output,RX2_5
+U3,OutputFIFO,Egress SRAM 64 x 64,23,Q22,output,RX2_6
+U3,OutputFIFO,Egress SRAM 64 x 64,24,Q23,output,RX2_7
+U3,OutputFIFO,Egress SRAM 64 x 64,25,Q24,output,RX3_0
+U3,OutputFIFO,Egress SRAM 64 x 64,26,Q25,output,RX3_1
+U3,OutputFIFO,Egress SRAM 64 x 64,27,Q26,output,RX3_2
+U3,OutputFIFO,Egress SRAM 64 x 64,28,Q27,output,RX3_3
+U3,OutputFIFO,Egress SRAM 64 x 64,29,Q28,output,RX3_4
+U3,OutputFIFO,Egress SRAM 64 x 64,30,Q29,output,RX3_5
+U3,OutputFIFO,Egress SRAM 64 x 64,31,Q30,output,RX3_6
+U3,OutputFIFO,Egress SRAM 64 x 64,32,Q31,output,RX3_7
+U3,OutputFIFO,Egress SRAM 64 x 64,33,Q32,output,RX4_0
+U3,OutputFIFO,Egress SRAM 64 x 64,34,Q33,output,RX4_1
+U3,OutputFIFO,Egress SRAM 64 x 64,35,Q34,output,RX4_2
+U3,OutputFIFO,Egress SRAM 64 x 64,36,Q35,output,RX4_3
+U3,OutputFIFO,Egress SRAM 64 x 64,37,Q36,output,RX4_4
+U3,OutputFIFO,Egress SRAM 64 x 64,38,Q37,output,RX4_5
+U3,OutputFIFO,Egress SRAM 64 x 64,39,Q38,output,RX4_6
+U3,OutputFIFO,Egress SRAM 64 x 64,40,Q39,output,RX4_7
+U3,OutputFIFO,Egress SRAM 64 x 64,41,Q40,output,RX5_0
+U3,OutputFIFO,Egress SRAM 64 x 64,42,Q41,output,RX5_1
+U3,OutputFIFO,Egress SRAM 64 x 64,43,Q42,output,RX5_2
+U3,OutputFIFO,Egress SRAM 64 x 64,44,Q43,output,RX5_3
+U3,OutputFIFO,Egress SRAM 64 x 64,45,Q44,output,RX5_4
+U3,OutputFIFO,Egress SRAM 64 x 64,46,Q45,output,RX5_5
+U3,OutputFIFO,Egress SRAM 64 x 64,47,Q46,output,RX5_6
+U3,OutputFIFO,Egress SRAM 64 x 64,48,Q47,output,RX5_7
+U3,OutputFIFO,Egress SRAM 64 x 64,49,Q48,output,RX6_0
+U3,OutputFIFO,Egress SRAM 64 x 64,50,Q49,output,RX6_1
+U3,OutputFIFO,Egress SRAM 64 x 64,51,Q50,output,RX6_2
+U3,OutputFIFO,Egress SRAM 64 x 64,52,Q51,output,RX6_3
+U3,OutputFIFO,Egress SRAM 64 x 64,53,Q52,output,RX6_4
+U3,OutputFIFO,Egress SRAM 64 x 64,54,Q53,output,RX6_5
+U3,OutputFIFO,Egress SRAM 64 x 64,55,Q54,output,RX6_6
+U3,OutputFIFO,Egress SRAM 64 x 64,56,Q55,output,RX6_7
+U3,OutputFIFO,Egress SRAM 64 x 64,57,Q56,output,RX7_0
+U3,OutputFIFO,Egress SRAM 64 x 64,58,Q57,output,RX7_1
+U3,OutputFIFO,Egress SRAM 64 x 64,59,Q58,output,RX7_2
+U3,OutputFIFO,Egress SRAM 64 x 64,60,Q59,output,RX7_3
+U3,OutputFIFO,Egress SRAM 64 x 64,61,Q60,output,RX7_4
+U3,OutputFIFO,Egress SRAM 64 x 64,62,Q61,output,RX7_5
+U3,OutputFIFO,Egress SRAM 64 x 64,63,Q62,output,RX7_6
+U3,OutputFIFO,Egress SRAM 64 x 64,64,Q63,output,RX7_7
+U3,OutputFIFO,Egress SRAM 64 x 64,65,VALID,output,RX_VALID
+U3,OutputFIFO,Egress SRAM 64 x 64,66,CREDIT,output,OUT_SPACE
+U3,OutputFIFO,Egress SRAM 64 x 64,67,D63,input,DOUT7_7
+U3,OutputFIFO,Egress SRAM 64 x 64,68,D62,input,DOUT7_6
+U3,OutputFIFO,Egress SRAM 64 x 64,69,D61,input,DOUT7_5
+U3,OutputFIFO,Egress SRAM 64 x 64,70,D60,input,DOUT7_4
+U3,OutputFIFO,Egress SRAM 64 x 64,71,D59,input,DOUT7_3
+U3,OutputFIFO,Egress SRAM 64 x 64,72,D58,input,DOUT7_2
+U3,OutputFIFO,Egress SRAM 64 x 64,73,D57,input,DOUT7_1
+U3,OutputFIFO,Egress SRAM 64 x 64,74,D56,input,DOUT7_0
+U3,OutputFIFO,Egress SRAM 64 x 64,75,D55,input,DOUT6_7
+U3,OutputFIFO,Egress SRAM 64 x 64,76,D54,input,DOUT6_6
+U3,OutputFIFO,Egress SRAM 64 x 64,77,D53,input,DOUT6_5
+U3,OutputFIFO,Egress SRAM 64 x 64,78,D52,input,DOUT6_4
+U3,OutputFIFO,Egress SRAM 64 x 64,79,D51,input,DOUT6_3
+U3,OutputFIFO,Egress SRAM 64 x 64,80,D50,input,DOUT6_2
+U3,OutputFIFO,Egress SRAM 64 x 64,81,D49,input,DOUT6_1
+U3,OutputFIFO,Egress SRAM 64 x 64,82,D48,input,DOUT6_0
+U3,OutputFIFO,Egress SRAM 64 x 64,83,D47,input,DOUT5_7
+U3,OutputFIFO,Egress SRAM 64 x 64,84,D46,input,DOUT5_6
+U3,OutputFIFO,Egress SRAM 64 x 64,85,D45,input,DOUT5_5
+U3,OutputFIFO,Egress SRAM 64 x 64,86,D44,input,DOUT5_4
+U3,OutputFIFO,Egress SRAM 64 x 64,87,D43,input,DOUT5_3
+U3,OutputFIFO,Egress SRAM 64 x 64,88,D42,input,DOUT5_2
+U3,OutputFIFO,Egress SRAM 64 x 64,89,D41,input,DOUT5_1
+U3,OutputFIFO,Egress SRAM 64 x 64,90,D40,input,DOUT5_0
+U3,OutputFIFO,Egress SRAM 64 x 64,91,D39,input,DOUT4_7
+U3,OutputFIFO,Egress SRAM 64 x 64,92,D38,input,DOUT4_6
+U3,OutputFIFO,Egress SRAM 64 x 64,93,D37,input,DOUT4_5
+U3,OutputFIFO,Egress SRAM 64 x 64,94,D36,input,DOUT4_4
+U3,OutputFIFO,Egress SRAM 64 x 64,95,D35,input,DOUT4_3
+U3,OutputFIFO,Egress SRAM 64 x 64,96,D34,input,DOUT4_2
+U3,OutputFIFO,Egress SRAM 64 x 64,97,D33,input,DOUT4_1
+U3,OutputFIFO,Egress SRAM 64 x 64,98,D32,input,DOUT4_0
+U3,OutputFIFO,Egress SRAM 64 x 64,99,D31,input,DOUT3_7
+U3,OutputFIFO,Egress SRAM 64 x 64,100,D30,input,DOUT3_6
+U3,OutputFIFO,Egress SRAM 64 x 64,101,D29,input,DOUT3_5
+U3,OutputFIFO,Egress SRAM 64 x 64,102,D28,input,DOUT3_4
+U3,OutputFIFO,Egress SRAM 64 x 64,103,D27,input,DOUT3_3
+U3,OutputFIFO,Egress SRAM 64 x 64,104,D26,input,DOUT3_2
+U3,OutputFIFO,Egress SRAM 64 x 64,105,D25,input,DOUT3_1
+U3,OutputFIFO,Egress SRAM 64 x 64,106,D24,input,DOUT3_0
+U3,OutputFIFO,Egress SRAM 64 x 64,107,D23,input,DOUT2_7
+U3,OutputFIFO,Egress SRAM 64 x 64,108,D22,input,DOUT2_6
+U3,OutputFIFO,Egress SRAM 64 x 64,109,D21,input,DOUT2_5
+U3,OutputFIFO,Egress SRAM 64 x 64,110,D20,input,DOUT2_4
+U3,OutputFIFO,Egress SRAM 64 x 64,111,D19,input,DOUT2_3
+U3,OutputFIFO,Egress SRAM 64 x 64,112,D18,input,DOUT2_2
+U3,OutputFIFO,Egress SRAM 64 x 64,113,D17,input,DOUT2_1
+U3,OutputFIFO,Egress SRAM 64 x 64,114,D16,input,DOUT2_0
+U3,OutputFIFO,Egress SRAM 64 x 64,115,D15,input,DOUT1_7
+U3,OutputFIFO,Egress SRAM 64 x 64,116,D14,input,DOUT1_6
+U3,OutputFIFO,Egress SRAM 64 x 64,117,D13,input,DOUT1_5
+U3,OutputFIFO,Egress SRAM 64 x 64,118,D12,input,DOUT1_4
+U3,OutputFIFO,Egress SRAM 64 x 64,119,D11,input,DOUT1_3
+U3,OutputFIFO,Egress SRAM 64 x 64,120,D10,input,DOUT1_2
+U3,OutputFIFO,Egress SRAM 64 x 64,121,D9,input,DOUT1_1
+U3,OutputFIFO,Egress SRAM 64 x 64,122,D8,input,DOUT1_0
+U3,OutputFIFO,Egress SRAM 64 x 64,123,D7,input,DOUT0_7
+U3,OutputFIFO,Egress SRAM 64 x 64,124,D6,input,DOUT0_6
+U3,OutputFIFO,Egress SRAM 64 x 64,125,D5,input,DOUT0_5
+U3,OutputFIFO,Egress SRAM 64 x 64,126,D4,input,DOUT0_4
+U3,OutputFIFO,Egress SRAM 64 x 64,127,D3,input,DOUT0_3
+U3,OutputFIFO,Egress SRAM 64 x 64,128,D2,input,DOUT0_2
+U3,OutputFIFO,Egress SRAM 64 x 64,129,D1,input,DOUT0_1
+U3,OutputFIFO,Egress SRAM 64 x 64,130,D0,input,DOUT0_0
+U3,OutputFIFO,Egress SRAM 64 x 64,131,PUSH,input,COMMIT
+U3,OutputFIFO,Egress SRAM 64 x 64,132,POP,input,RX_READY
+U3,OutputFIFO,Egress SRAM 64 x 64,133,RESERVE,input,ISSUE
+U3,OutputFIFO,Egress SRAM 64 x 64,134,CLK,input,SLOT_CLK
+U3,OutputFIFO,Egress SRAM 64 x 64,135,RST_N,input,RST_N
+U3,OutputFIFO,Egress SRAM 64 x 64,136,VDD,power_in,VDD
+U3,OutputFIFO,Egress SRAM 64 x 64,137,GND,power_in,GND
+U4,Sequencer,Credit / valid delay,1,IN_VALID,input,IN_VALID
+U4,Sequencer,Credit / valid delay,2,OUT_SPACE,input,OUT_SPACE
+U4,Sequencer,Credit / valid delay,3,CLK,input,SLOT_CLK
+U4,Sequencer,Credit / valid delay,4,RST_N,input,RST_N
+U4,Sequencer,Credit / valid delay,5,VDD,power_in,VDD
+U4,Sequencer,Credit / valid delay,6,GND,power_in,GND
+U4,Sequencer,Credit / valid delay,7,ISSUE,output,ISSUE
+U4,Sequencer,Credit / valid delay,8,SAMPLE,output,SAMPLE
+U4,Sequencer,Credit / valid delay,9,COMMIT,output,COMMIT
+U5,Regulators,PMIC + references,1,VIN5,power_in,VIN5
+U5,Regulators,PMIC + references,2,GND,power_in,GND
+U5,Regulators,PMIC + references,3,VDD,power_out,VDD
+U5,Regulators,PMIC + references,4,VANA,power_out,VANA
+U5,Regulators,PMIC + references,5,VPD,power_out,VPD
+U5,Regulators,PMIC + references,6,VREF,power_out,VREF
+U6,Bias,SPI trims / laser drivers,1,ILD0,output,ILD0
+U6,Bias,SPI trims / laser drivers,2,ILD1,output,ILD1
+U6,Bias,SPI trims / laser drivers,3,ILD2,output,ILD2
+U6,Bias,SPI trims / laser drivers,4,ILD3,output,ILD3
+U6,Bias,SPI trims / laser drivers,5,ILD4,output,ILD4
+U6,Bias,SPI trims / laser drivers,6,ILD5,output,ILD5
+U6,Bias,SPI trims / laser drivers,7,ILD6,output,ILD6
+U6,Bias,SPI trims / laser drivers,8,ILD7,output,ILD7
+U6,Bias,SPI trims / laser drivers,9,BIAS0,output,BIAS0
+U6,Bias,SPI trims / laser drivers,10,BIAS1,output,BIAS1
+U6,Bias,SPI trims / laser drivers,11,BIAS2,output,BIAS2
+U6,Bias,SPI trims / laser drivers,12,BIAS3,output,BIAS3
+U6,Bias,SPI trims / laser drivers,13,BIAS4,output,BIAS4
+U6,Bias,SPI trims / laser drivers,14,BIAS5,output,BIAS5
+U6,Bias,SPI trims / laser drivers,15,BIAS6,output,BIAS6
+U6,Bias,SPI trims / laser drivers,16,BIAS7,output,BIAS7
+U6,Bias,SPI trims / laser drivers,17,CFG_SCK,input,CFG_SCK
+U6,Bias,SPI trims / laser drivers,18,CFG_DATA,input,CFG_DATA
+U6,Bias,SPI trims / laser drivers,19,CFG_CS_N,input,CFG_CS_N
+U6,Bias,SPI trims / laser drivers,20,RST_N,input,RST_N
+U6,Bias,SPI trims / laser drivers,21,VDD,power_in,VDD
+U6,Bias,SPI trims / laser drivers,22,VANA,power_in,VANA
+U6,Bias,SPI trims / laser drivers,23,GND,power_in,GND
+U6,Bias,SPI trims / laser drivers,24,W77,output,W77
+U6,Bias,SPI trims / laser drivers,25,W67,output,W67
+U6,Bias,SPI trims / laser drivers,26,W57,output,W57
+U6,Bias,SPI trims / laser drivers,27,W47,output,W47
+U6,Bias,SPI trims / laser drivers,28,W37,output,W37
+U6,Bias,SPI trims / laser drivers,29,W27,output,W27
+U6,Bias,SPI trims / laser drivers,30,W17,output,W17
+U6,Bias,SPI trims / laser drivers,31,W07,output,W07
+U6,Bias,SPI trims / laser drivers,32,W76,output,W76
+U6,Bias,SPI trims / laser drivers,33,W66,output,W66
+U6,Bias,SPI trims / laser drivers,34,W56,output,W56
+U6,Bias,SPI trims / laser drivers,35,W46,output,W46
+U6,Bias,SPI trims / laser drivers,36,W36,output,W36
+U6,Bias,SPI trims / laser drivers,37,W26,output,W26
+U6,Bias,SPI trims / laser drivers,38,W16,output,W16
+U6,Bias,SPI trims / laser drivers,39,W06,output,W06
+U6,Bias,SPI trims / laser drivers,40,W75,output,W75
+U6,Bias,SPI trims / laser drivers,41,W65,output,W65
+U6,Bias,SPI trims / laser drivers,42,W55,output,W55
+U6,Bias,SPI trims / laser drivers,43,W45,output,W45
+U6,Bias,SPI trims / laser drivers,44,W35,output,W35
+U6,Bias,SPI trims / laser drivers,45,W25,output,W25
+U6,Bias,SPI trims / laser drivers,46,W15,output,W15
+U6,Bias,SPI trims / laser drivers,47,W05,output,W05
+U6,Bias,SPI trims / laser drivers,48,W74,output,W74
+U6,Bias,SPI trims / laser drivers,49,W64,output,W64
+U6,Bias,SPI trims / laser drivers,50,W54,output,W54
+U6,Bias,SPI trims / laser drivers,51,W44,output,W44
+U6,Bias,SPI trims / laser drivers,52,W34,output,W34
+U6,Bias,SPI trims / laser drivers,53,W24,output,W24
+U6,Bias,SPI trims / laser drivers,54,W14,output,W14
+U6,Bias,SPI trims / laser drivers,55,W04,output,W04
+U6,Bias,SPI trims / laser drivers,56,W73,output,W73
+U6,Bias,SPI trims / laser drivers,57,W63,output,W63
+U6,Bias,SPI trims / laser drivers,58,W53,output,W53
+U6,Bias,SPI trims / laser drivers,59,W43,output,W43
+U6,Bias,SPI trims / laser drivers,60,W33,output,W33
+U6,Bias,SPI trims / laser drivers,61,W23,output,W23
+U6,Bias,SPI trims / laser drivers,62,W13,output,W13
+U6,Bias,SPI trims / laser drivers,63,W03,output,W03
+U6,Bias,SPI trims / laser drivers,64,W72,output,W72
+U6,Bias,SPI trims / laser drivers,65,W62,output,W62
+U6,Bias,SPI trims / laser drivers,66,W52,output,W52
+U6,Bias,SPI trims / laser drivers,67,W42,output,W42
+U6,Bias,SPI trims / laser drivers,68,W32,output,W32
+U6,Bias,SPI trims / laser drivers,69,W22,output,W22
+U6,Bias,SPI trims / laser drivers,70,W12,output,W12
+U6,Bias,SPI trims / laser drivers,71,W02,output,W02
+U6,Bias,SPI trims / laser drivers,72,W71,output,W71
+U6,Bias,SPI trims / laser drivers,73,W61,output,W61
+U6,Bias,SPI trims / laser drivers,74,W51,output,W51
+U6,Bias,SPI trims / laser drivers,75,W41,output,W41
+U6,Bias,SPI trims / laser drivers,76,W31,output,W31
+U6,Bias,SPI trims / laser drivers,77,W21,output,W21
+U6,Bias,SPI trims / laser drivers,78,W11,output,W11
+U6,Bias,SPI trims / laser drivers,79,W01,output,W01
+U6,Bias,SPI trims / laser drivers,80,W70,output,W70
+U6,Bias,SPI trims / laser drivers,81,W60,output,W60
+U6,Bias,SPI trims / laser drivers,82,W50,output,W50
+U6,Bias,SPI trims / laser drivers,83,W40,output,W40
+U6,Bias,SPI trims / laser drivers,84,W30,output,W30
+U6,Bias,SPI trims / laser drivers,85,W20,output,W20
+U6,Bias,SPI trims / laser drivers,86,W10,output,W10
+U6,Bias,SPI trims / laser drivers,87,W00,output,W00
+W1,Weight,MZI 00,1,IN,input,O_S00
+W1,Weight,MZI 00,2,TRIM,input,W00
+W1,Weight,MZI 00,3,GND,power_in,GND
+W1,Weight,MZI 00,4,PLUS,output,O_P00
+W1,Weight,MZI 00,5,MINUS,output,O_N00
+W10,Weight,MZI 11,1,IN,input,O_S11
+W10,Weight,MZI 11,2,TRIM,input,W11
+W10,Weight,MZI 11,3,GND,power_in,GND
+W10,Weight,MZI 11,4,PLUS,output,O_P11
+W10,Weight,MZI 11,5,MINUS,output,O_N11
+W11,Weight,MZI 12,1,IN,input,O_S12
+W11,Weight,MZI 12,2,TRIM,input,W12
+W11,Weight,MZI 12,3,GND,power_in,GND
+W11,Weight,MZI 12,4,PLUS,output,O_P12
+W11,Weight,MZI 12,5,MINUS,output,O_N12
+W12,Weight,MZI 13,1,IN,input,O_S13
+W12,Weight,MZI 13,2,TRIM,input,W13
+W12,Weight,MZI 13,3,GND,power_in,GND
+W12,Weight,MZI 13,4,PLUS,output,O_P13
+W12,Weight,MZI 13,5,MINUS,output,O_N13
+W13,Weight,MZI 14,1,IN,input,O_S14
+W13,Weight,MZI 14,2,TRIM,input,W14
+W13,Weight,MZI 14,3,GND,power_in,GND
+W13,Weight,MZI 14,4,PLUS,output,O_P14
+W13,Weight,MZI 14,5,MINUS,output,O_N14
+W14,Weight,MZI 15,1,IN,input,O_S15
+W14,Weight,MZI 15,2,TRIM,input,W15
+W14,Weight,MZI 15,3,GND,power_in,GND
+W14,Weight,MZI 15,4,PLUS,output,O_P15
+W14,Weight,MZI 15,5,MINUS,output,O_N15
+W15,Weight,MZI 16,1,IN,input,O_S16
+W15,Weight,MZI 16,2,TRIM,input,W16
+W15,Weight,MZI 16,3,GND,power_in,GND
+W15,Weight,MZI 16,4,PLUS,output,O_P16
+W15,Weight,MZI 16,5,MINUS,output,O_N16
+W16,Weight,MZI 17,1,IN,input,O_S17
+W16,Weight,MZI 17,2,TRIM,input,W17
+W16,Weight,MZI 17,3,GND,power_in,GND
+W16,Weight,MZI 17,4,PLUS,output,O_P17
+W16,Weight,MZI 17,5,MINUS,output,O_N17
+W17,Weight,MZI 20,1,IN,input,O_S20
+W17,Weight,MZI 20,2,TRIM,input,W20
+W17,Weight,MZI 20,3,GND,power_in,GND
+W17,Weight,MZI 20,4,PLUS,output,O_P20
+W17,Weight,MZI 20,5,MINUS,output,O_N20
+W18,Weight,MZI 21,1,IN,input,O_S21
+W18,Weight,MZI 21,2,TRIM,input,W21
+W18,Weight,MZI 21,3,GND,power_in,GND
+W18,Weight,MZI 21,4,PLUS,output,O_P21
+W18,Weight,MZI 21,5,MINUS,output,O_N21
+W19,Weight,MZI 22,1,IN,input,O_S22
+W19,Weight,MZI 22,2,TRIM,input,W22
+W19,Weight,MZI 22,3,GND,power_in,GND
+W19,Weight,MZI 22,4,PLUS,output,O_P22
+W19,Weight,MZI 22,5,MINUS,output,O_N22
+W2,Weight,MZI 01,1,IN,input,O_S01
+W2,Weight,MZI 01,2,TRIM,input,W01
+W2,Weight,MZI 01,3,GND,power_in,GND
+W2,Weight,MZI 01,4,PLUS,output,O_P01
+W2,Weight,MZI 01,5,MINUS,output,O_N01
+W20,Weight,MZI 23,1,IN,input,O_S23
+W20,Weight,MZI 23,2,TRIM,input,W23
+W20,Weight,MZI 23,3,GND,power_in,GND
+W20,Weight,MZI 23,4,PLUS,output,O_P23
+W20,Weight,MZI 23,5,MINUS,output,O_N23
+W21,Weight,MZI 24,1,IN,input,O_S24
+W21,Weight,MZI 24,2,TRIM,input,W24
+W21,Weight,MZI 24,3,GND,power_in,GND
+W21,Weight,MZI 24,4,PLUS,output,O_P24
+W21,Weight,MZI 24,5,MINUS,output,O_N24
+W22,Weight,MZI 25,1,IN,input,O_S25
+W22,Weight,MZI 25,2,TRIM,input,W25
+W22,Weight,MZI 25,3,GND,power_in,GND
+W22,Weight,MZI 25,4,PLUS,output,O_P25
+W22,Weight,MZI 25,5,MINUS,output,O_N25
+W23,Weight,MZI 26,1,IN,input,O_S26
+W23,Weight,MZI 26,2,TRIM,input,W26
+W23,Weight,MZI 26,3,GND,power_in,GND
+W23,Weight,MZI 26,4,PLUS,output,O_P26
+W23,Weight,MZI 26,5,MINUS,output,O_N26
+W24,Weight,MZI 27,1,IN,input,O_S27
+W24,Weight,MZI 27,2,TRIM,input,W27
+W24,Weight,MZI 27,3,GND,power_in,GND
+W24,Weight,MZI 27,4,PLUS,output,O_P27
+W24,Weight,MZI 27,5,MINUS,output,O_N27
+W25,Weight,MZI 30,1,IN,input,O_S30
+W25,Weight,MZI 30,2,TRIM,input,W30
+W25,Weight,MZI 30,3,GND,power_in,GND
+W25,Weight,MZI 30,4,PLUS,output,O_P30
+W25,Weight,MZI 30,5,MINUS,output,O_N30
+W26,Weight,MZI 31,1,IN,input,O_S31
+W26,Weight,MZI 31,2,TRIM,input,W31
+W26,Weight,MZI 31,3,GND,power_in,GND
+W26,Weight,MZI 31,4,PLUS,output,O_P31
+W26,Weight,MZI 31,5,MINUS,output,O_N31
+W27,Weight,MZI 32,1,IN,input,O_S32
+W27,Weight,MZI 32,2,TRIM,input,W32
+W27,Weight,MZI 32,3,GND,power_in,GND
+W27,Weight,MZI 32,4,PLUS,output,O_P32
+W27,Weight,MZI 32,5,MINUS,output,O_N32
+W28,Weight,MZI 33,1,IN,input,O_S33
+W28,Weight,MZI 33,2,TRIM,input,W33
+W28,Weight,MZI 33,3,GND,power_in,GND
+W28,Weight,MZI 33,4,PLUS,output,O_P33
+W28,Weight,MZI 33,5,MINUS,output,O_N33
+W29,Weight,MZI 34,1,IN,input,O_S34
+W29,Weight,MZI 34,2,TRIM,input,W34
+W29,Weight,MZI 34,3,GND,power_in,GND
+W29,Weight,MZI 34,4,PLUS,output,O_P34
+W29,Weight,MZI 34,5,MINUS,output,O_N34
+W3,Weight,MZI 02,1,IN,input,O_S02
+W3,Weight,MZI 02,2,TRIM,input,W02
+W3,Weight,MZI 02,3,GND,power_in,GND
+W3,Weight,MZI 02,4,PLUS,output,O_P02
+W3,Weight,MZI 02,5,MINUS,output,O_N02
+W30,Weight,MZI 35,1,IN,input,O_S35
+W30,Weight,MZI 35,2,TRIM,input,W35
+W30,Weight,MZI 35,3,GND,power_in,GND
+W30,Weight,MZI 35,4,PLUS,output,O_P35
+W30,Weight,MZI 35,5,MINUS,output,O_N35
+W31,Weight,MZI 36,1,IN,input,O_S36
+W31,Weight,MZI 36,2,TRIM,input,W36
+W31,Weight,MZI 36,3,GND,power_in,GND
+W31,Weight,MZI 36,4,PLUS,output,O_P36
+W31,Weight,MZI 36,5,MINUS,output,O_N36
+W32,Weight,MZI 37,1,IN,input,O_S37
+W32,Weight,MZI 37,2,TRIM,input,W37
+W32,Weight,MZI 37,3,GND,power_in,GND
+W32,Weight,MZI 37,4,PLUS,output,O_P37
+W32,Weight,MZI 37,5,MINUS,output,O_N37
+W33,Weight,MZI 40,1,IN,input,O_S40
+W33,Weight,MZI 40,2,TRIM,input,W40
+W33,Weight,MZI 40,3,GND,power_in,GND
+W33,Weight,MZI 40,4,PLUS,output,O_P40
+W33,Weight,MZI 40,5,MINUS,output,O_N40
+W34,Weight,MZI 41,1,IN,input,O_S41
+W34,Weight,MZI 41,2,TRIM,input,W41
+W34,Weight,MZI 41,3,GND,power_in,GND
+W34,Weight,MZI 41,4,PLUS,output,O_P41
+W34,Weight,MZI 41,5,MINUS,output,O_N41
+W35,Weight,MZI 42,1,IN,input,O_S42
+W35,Weight,MZI 42,2,TRIM,input,W42
+W35,Weight,MZI 42,3,GND,power_in,GND
+W35,Weight,MZI 42,4,PLUS,output,O_P42
+W35,Weight,MZI 42,5,MINUS,output,O_N42
+W36,Weight,MZI 43,1,IN,input,O_S43
+W36,Weight,MZI 43,2,TRIM,input,W43
+W36,Weight,MZI 43,3,GND,power_in,GND
+W36,Weight,MZI 43,4,PLUS,output,O_P43
+W36,Weight,MZI 43,5,MINUS,output,O_N43
+W37,Weight,MZI 44,1,IN,input,O_S44
+W37,Weight,MZI 44,2,TRIM,input,W44
+W37,Weight,MZI 44,3,GND,power_in,GND
+W37,Weight,MZI 44,4,PLUS,output,O_P44
+W37,Weight,MZI 44,5,MINUS,output,O_N44
+W38,Weight,MZI 45,1,IN,input,O_S45
+W38,Weight,MZI 45,2,TRIM,input,W45
+W38,Weight,MZI 45,3,GND,power_in,GND
+W38,Weight,MZI 45,4,PLUS,output,O_P45
+W38,Weight,MZI 45,5,MINUS,output,O_N45
+W39,Weight,MZI 46,1,IN,input,O_S46
+W39,Weight,MZI 46,2,TRIM,input,W46
+W39,Weight,MZI 46,3,GND,power_in,GND
+W39,Weight,MZI 46,4,PLUS,output,O_P46
+W39,Weight,MZI 46,5,MINUS,output,O_N46
+W4,Weight,MZI 03,1,IN,input,O_S03
+W4,Weight,MZI 03,2,TRIM,input,W03
+W4,Weight,MZI 03,3,GND,power_in,GND
+W4,Weight,MZI 03,4,PLUS,output,O_P03
+W4,Weight,MZI 03,5,MINUS,output,O_N03
+W40,Weight,MZI 47,1,IN,input,O_S47
+W40,Weight,MZI 47,2,TRIM,input,W47
+W40,Weight,MZI 47,3,GND,power_in,GND
+W40,Weight,MZI 47,4,PLUS,output,O_P47
+W40,Weight,MZI 47,5,MINUS,output,O_N47
+W41,Weight,MZI 50,1,IN,input,O_S50
+W41,Weight,MZI 50,2,TRIM,input,W50
+W41,Weight,MZI 50,3,GND,power_in,GND
+W41,Weight,MZI 50,4,PLUS,output,O_P50
+W41,Weight,MZI 50,5,MINUS,output,O_N50
+W42,Weight,MZI 51,1,IN,input,O_S51
+W42,Weight,MZI 51,2,TRIM,input,W51
+W42,Weight,MZI 51,3,GND,power_in,GND
+W42,Weight,MZI 51,4,PLUS,output,O_P51
+W42,Weight,MZI 51,5,MINUS,output,O_N51
+W43,Weight,MZI 52,1,IN,input,O_S52
+W43,Weight,MZI 52,2,TRIM,input,W52
+W43,Weight,MZI 52,3,GND,power_in,GND
+W43,Weight,MZI 52,4,PLUS,output,O_P52
+W43,Weight,MZI 52,5,MINUS,output,O_N52
+W44,Weight,MZI 53,1,IN,input,O_S53
+W44,Weight,MZI 53,2,TRIM,input,W53
+W44,Weight,MZI 53,3,GND,power_in,GND
+W44,Weight,MZI 53,4,PLUS,output,O_P53
+W44,Weight,MZI 53,5,MINUS,output,O_N53
+W45,Weight,MZI 54,1,IN,input,O_S54
+W45,Weight,MZI 54,2,TRIM,input,W54
+W45,Weight,MZI 54,3,GND,power_in,GND
+W45,Weight,MZI 54,4,PLUS,output,O_P54
+W45,Weight,MZI 54,5,MINUS,output,O_N54
+W46,Weight,MZI 55,1,IN,input,O_S55
+W46,Weight,MZI 55,2,TRIM,input,W55
+W46,Weight,MZI 55,3,GND,power_in,GND
+W46,Weight,MZI 55,4,PLUS,output,O_P55
+W46,Weight,MZI 55,5,MINUS,output,O_N55
+W47,Weight,MZI 56,1,IN,input,O_S56
+W47,Weight,MZI 56,2,TRIM,input,W56
+W47,Weight,MZI 56,3,GND,power_in,GND
+W47,Weight,MZI 56,4,PLUS,output,O_P56
+W47,Weight,MZI 56,5,MINUS,output,O_N56
+W48,Weight,MZI 57,1,IN,input,O_S57
+W48,Weight,MZI 57,2,TRIM,input,W57
+W48,Weight,MZI 57,3,GND,power_in,GND
+W48,Weight,MZI 57,4,PLUS,output,O_P57
+W48,Weight,MZI 57,5,MINUS,output,O_N57
+W49,Weight,MZI 60,1,IN,input,O_S60
+W49,Weight,MZI 60,2,TRIM,input,W60
+W49,Weight,MZI 60,3,GND,power_in,GND
+W49,Weight,MZI 60,4,PLUS,output,O_P60
+W49,Weight,MZI 60,5,MINUS,output,O_N60
+W5,Weight,MZI 04,1,IN,input,O_S04
+W5,Weight,MZI 04,2,TRIM,input,W04
+W5,Weight,MZI 04,3,GND,power_in,GND
+W5,Weight,MZI 04,4,PLUS,output,O_P04
+W5,Weight,MZI 04,5,MINUS,output,O_N04
+W50,Weight,MZI 61,1,IN,input,O_S61
+W50,Weight,MZI 61,2,TRIM,input,W61
+W50,Weight,MZI 61,3,GND,power_in,GND
+W50,Weight,MZI 61,4,PLUS,output,O_P61
+W50,Weight,MZI 61,5,MINUS,output,O_N61
+W51,Weight,MZI 62,1,IN,input,O_S62
+W51,Weight,MZI 62,2,TRIM,input,W62
+W51,Weight,MZI 62,3,GND,power_in,GND
+W51,Weight,MZI 62,4,PLUS,output,O_P62
+W51,Weight,MZI 62,5,MINUS,output,O_N62
+W52,Weight,MZI 63,1,IN,input,O_S63
+W52,Weight,MZI 63,2,TRIM,input,W63
+W52,Weight,MZI 63,3,GND,power_in,GND
+W52,Weight,MZI 63,4,PLUS,output,O_P63
+W52,Weight,MZI 63,5,MINUS,output,O_N63
+W53,Weight,MZI 64,1,IN,input,O_S64
+W53,Weight,MZI 64,2,TRIM,input,W64
+W53,Weight,MZI 64,3,GND,power_in,GND
+W53,Weight,MZI 64,4,PLUS,output,O_P64
+W53,Weight,MZI 64,5,MINUS,output,O_N64
+W54,Weight,MZI 65,1,IN,input,O_S65
+W54,Weight,MZI 65,2,TRIM,input,W65
+W54,Weight,MZI 65,3,GND,power_in,GND
+W54,Weight,MZI 65,4,PLUS,output,O_P65
+W54,Weight,MZI 65,5,MINUS,output,O_N65
+W55,Weight,MZI 66,1,IN,input,O_S66
+W55,Weight,MZI 66,2,TRIM,input,W66
+W55,Weight,MZI 66,3,GND,power_in,GND
+W55,Weight,MZI 66,4,PLUS,output,O_P66
+W55,Weight,MZI 66,5,MINUS,output,O_N66
+W56,Weight,MZI 67,1,IN,input,O_S67
+W56,Weight,MZI 67,2,TRIM,input,W67
+W56,Weight,MZI 67,3,GND,power_in,GND
+W56,Weight,MZI 67,4,PLUS,output,O_P67
+W56,Weight,MZI 67,5,MINUS,output,O_N67
+W57,Weight,MZI 70,1,IN,input,O_S70
+W57,Weight,MZI 70,2,TRIM,input,W70
+W57,Weight,MZI 70,3,GND,power_in,GND
+W57,Weight,MZI 70,4,PLUS,output,O_P70
+W57,Weight,MZI 70,5,MINUS,output,O_N70
+W58,Weight,MZI 71,1,IN,input,O_S71
+W58,Weight,MZI 71,2,TRIM,input,W71
+W58,Weight,MZI 71,3,GND,power_in,GND
+W58,Weight,MZI 71,4,PLUS,output,O_P71
+W58,Weight,MZI 71,5,MINUS,output,O_N71
+W59,Weight,MZI 72,1,IN,input,O_S72
+W59,Weight,MZI 72,2,TRIM,input,W72
+W59,Weight,MZI 72,3,GND,power_in,GND
+W59,Weight,MZI 72,4,PLUS,output,O_P72
+W59,Weight,MZI 72,5,MINUS,output,O_N72
+W6,Weight,MZI 05,1,IN,input,O_S05
+W6,Weight,MZI 05,2,TRIM,input,W05
+W6,Weight,MZI 05,3,GND,power_in,GND
+W6,Weight,MZI 05,4,PLUS,output,O_P05
+W6,Weight,MZI 05,5,MINUS,output,O_N05
+W60,Weight,MZI 73,1,IN,input,O_S73
+W60,Weight,MZI 73,2,TRIM,input,W73
+W60,Weight,MZI 73,3,GND,power_in,GND
+W60,Weight,MZI 73,4,PLUS,output,O_P73
+W60,Weight,MZI 73,5,MINUS,output,O_N73
+W61,Weight,MZI 74,1,IN,input,O_S74
+W61,Weight,MZI 74,2,TRIM,input,W74
+W61,Weight,MZI 74,3,GND,power_in,GND
+W61,Weight,MZI 74,4,PLUS,output,O_P74
+W61,Weight,MZI 74,5,MINUS,output,O_N74
+W62,Weight,MZI 75,1,IN,input,O_S75
+W62,Weight,MZI 75,2,TRIM,input,W75
+W62,Weight,MZI 75,3,GND,power_in,GND
+W62,Weight,MZI 75,4,PLUS,output,O_P75
+W62,Weight,MZI 75,5,MINUS,output,O_N75
+W63,Weight,MZI 76,1,IN,input,O_S76
+W63,Weight,MZI 76,2,TRIM,input,W76
+W63,Weight,MZI 76,3,GND,power_in,GND
+W63,Weight,MZI 76,4,PLUS,output,O_P76
+W63,Weight,MZI 76,5,MINUS,output,O_N76
+W64,Weight,MZI 77,1,IN,input,O_S77
+W64,Weight,MZI 77,2,TRIM,input,W77
+W64,Weight,MZI 77,3,GND,power_in,GND
+W64,Weight,MZI 77,4,PLUS,output,O_P77
+W64,Weight,MZI 77,5,MINUS,output,O_N77
+W7,Weight,MZI 06,1,IN,input,O_S06
+W7,Weight,MZI 06,2,TRIM,input,W06
+W7,Weight,MZI 06,3,GND,power_in,GND
+W7,Weight,MZI 06,4,PLUS,output,O_P06
+W7,Weight,MZI 06,5,MINUS,output,O_N06
+W8,Weight,MZI 07,1,IN,input,O_S07
+W8,Weight,MZI 07,2,TRIM,input,W07
+W8,Weight,MZI 07,3,GND,power_in,GND
+W8,Weight,MZI 07,4,PLUS,output,O_P07
+W8,Weight,MZI 07,5,MINUS,output,O_N07
+W9,Weight,MZI 10,1,IN,input,O_S10
+W9,Weight,MZI 10,2,TRIM,input,W10
+W9,Weight,MZI 10,3,GND,power_in,GND
+W9,Weight,MZI 10,4,PLUS,output,O_P10
+W9,Weight,MZI 10,5,MINUS,output,O_N10
+X1,Timebase,PLL + deskew,1,RST_N,input,RST_N
+X1,Timebase,PLL + deskew,2,VDD,power_in,VDD
+X1,Timebase,PLL + deskew,3,VANA,power_in,VANA
+X1,Timebase,PLL + deskew,4,GND,power_in,GND
+X1,Timebase,PLL + deskew,5,SLOT_CLK,output,SLOT_CLK
+X1,Timebase,PLL + deskew,6,DAC_CLK,output,DAC_CLK
+X1,Timebase,PLL + deskew,7,ADC_CLK,output,ADC_CLK
