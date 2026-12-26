@@ -71,9 +71,20 @@ fn transport_and_controls() {
     click(&mut panel, "Probe pins");
     assert_eq!(panel.part, "W12");
     assert!(panel.page == Page::Wiring);
+    click(&mut panel, "O_P13");
+    assert_eq!(panel.query, "=O_P13");
+    click(&mut panel, "MX3    Mux");
+    assert_eq!(panel.part, "MX3");
     click(&mut panel, "Link model");
     click(&mut panel, "Restore defaults");
     assert_eq!(panel.cfg, Settings::default());
+    panel.source = Pattern::Hold;
+    panel.word_edit = "FEDCBA9876543210".into();
+    click(&mut panel, "Apply");
+    assert_eq!(
+        panel.manual,
+        [0x10, 0x32, 0x54, 0x76, 0x98, 0xba, 0xdc, 0xfe]
+    );
 }
 
 /// CPU rasterizer for CI previews. Uses egui's real meshes and font atlas

@@ -41,6 +41,7 @@ struct Panel {
     part: String,
     query: String,
     manual: [u8; 8],
+    word_edit: String,
     source: Pattern,
     tx: f64,
     rx: f64,
@@ -73,6 +74,7 @@ impl Panel {
             part: "M1".into(),
             query: String::new(),
             manual: [255, 160, 80, 0, 255, 160, 80, 0],
+            word_edit: String::new(),
             source: Pattern::Wave,
             tx: 256.,
             rx: 256.,
@@ -265,11 +267,33 @@ impl Panel {
                     });
             });
             if self.source == Pattern::Hold {
+                ui.horizontal(|ui| {
+                    let editor = ui.add(
+                        TextEdit::singleline(&mut self.word_edit)
+                            .desired_width(177.)
+                            .font(TextStyle::Monospace)
+                            .hint_text(format!("{:016X}", u64::from_le_bytes(self.manual))),
+                    );
+                    let parsed = crate::hex(&self.word_edit).ok();
+                    let apply = ui.add_enabled(parsed.is_some(), Button::new("Apply"));
+                    if (apply.clicked()
+                        || (editor.lost_focus() && ui.input(|i| i.key_pressed(Key::Enter))))
+                        && let Some(word) = parsed
+                    {
+                        self.manual = word.to_le_bytes();
+                        self.word_edit.clear();
+                    }
+                });
+                if !self.word_edit.is_empty() && crate::hex(&self.word_edit).is_err() {
+                    ui.colored_label(PEACH, "Enter up to 16 hex digits.");
+                }
                 ui.spacing_mut().interact_size.x = 49.;
                 for lane in self.manual.chunks_mut(4) {
                     ui.horizontal(|ui| {
                         for x in lane {
-                            ui.add(DragValue::new(x).speed(1.));
+                            if ui.add(DragValue::new(x).speed(1.)).changed() {
+                                self.word_edit.clear();
+                            }
                         }
                     });
                 }
@@ -496,7 +520,7 @@ impl Panel {
                 if ui.small_button("Clear").clicked() {
                     self.query.clear();
                 }
-                ui.colored_label(GRAY, "Hover a net for every connected pin.");
+                ui.colored_label(GRAY, "Click a net to trace it. Hover for pins.");
             });
             let q = self.query.trim().to_ascii_lowercase();
             let fits = |s: &str| s.to_ascii_lowercase().contains(&q);
@@ -504,9 +528,15 @@ impl Panel {
                 .parts
                 .values()
                 .filter(|p| {
-                    fits(p.reference)
-                        || fits(p.value)
-                        || p.pins.iter().any(|pin| fits(b.nets[pin.net].name))
+                    if let Some(net) = q.strip_prefix('=') {
+                        p.pins
+                            .iter()
+                            .any(|pin| b.nets[pin.net].name.eq_ignore_ascii_case(net))
+                    } else {
+                        fits(p.reference)
+                            || fits(p.value)
+                            || p.pins.iter().any(|pin| fits(b.nets[pin.net].name))
+                    }
                 })
                 .collect();
             if !results.is_empty() && !results.iter().any(|p| p.reference == self.part) {
@@ -559,15 +589,22 @@ impl Panel {
                                         let net = &b.nets[pin.net];
                                         ui.monospace(pin.num.to_string());
                                         ui.monospace(pin.name);
-                                        ui.colored_label(
-                                            if net.name.starts_with("O_") {
-                                                MINT
-                                            } else {
-                                                BLUE
-                                            },
-                                            net.name,
-                                        )
-                                        .on_hover_text(net.terminals.join("\n"));
+                                        let color = if net.name.starts_with("O_") {
+                                            MINT
+                                        } else {
+                                            BLUE
+                                        };
+                                        if ui
+                                            .add(
+                                                Label::new(RichText::new(net.name).color(color))
+                                                    .sense(Sense::click()),
+                                            )
+                                            .on_hover_cursor(CursorIcon::PointingHand)
+                                            .on_hover_text(net.terminals.join("\n"))
+                                            .clicked()
+                                        {
+                                            self.query = format!("={}", net.name);
+                                        }
                                         ui.monospace(
                                             b.display(pin.net, self.processor.signals[pin.net]),
                                         );
